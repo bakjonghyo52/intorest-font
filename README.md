@@ -100,7 +100,7 @@ h1 {
 
 | 항목 | 내용 |
 | --- | --- |
-| Created By | [bbang-heeyeon](https://github.com/bbang-heeyeon), [bakjonghyo52](https://github.com/bakjonghyo52) |
+| Created By | [@bbang-heeyeon](https://github.com/bbang-heeyeon), [@bakjonghyo52](https://github.com/bakjonghyo52) |
 | [Contributors](https://github.com/bakjonghyo52/intorest-font/graphs/contributors) | [두 서체의 제작자 기록](https://github.com/bakjonghyo52/intorest-font/blob/main/AUTHORS.txt) |
 | License | [MIT License 전문](https://github.com/bakjonghyo52/intorest-font/blob/main/LICENSE) |
 | 주요 사용처 | 발표 슬라이드, 행사·전시 포스터, 브랜드 로고 |
