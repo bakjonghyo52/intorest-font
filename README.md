@@ -6,11 +6,11 @@
 
 ## 15초 모션 포스터 · 별을 찍다
 
-[![별표가 쌍별과 팡으로 바뀌고 검정과 파랑 두 가지 행사 포스터로 이어지는 영상 보기](https://raw.githubusercontent.com/bakjonghyo52/intorest-font/main/docs/star-type.jpg)](https://github.com/bakjonghyo52/intorest-font/blob/main/docs/IntoRest-Star-Type-Music.mp4)
+[![별표가 쌍별과 팡으로 바뀌고 검정과 파랑 두 가지 행사 포스터로 이어지는 영상 보기](https://raw.githubusercontent.com/bakjonghyo52/intorest-font/main/docs/star-type.jpg)](https://intorest.tech/font.html#motion)
 
 `*`를 입력하면 별 하나가, `*+*`를 입력하면 쌍별이 나타납니다. `*!`로 별이 터지는 순간부터 다섯 굵기가 포스터의 인상을 어떻게 바꾸는지 음악과 함께 감상해 보세요.
 
-[▶ 영상 재생](https://github.com/bakjonghyo52/intorest-font/blob/main/docs/IntoRest-Star-Type-Music.mp4) · [MP4 원본 다운로드](https://github.com/bakjonghyo52/intorest-font/raw/refs/heads/main/docs/IntoRest-Star-Type-Music.mp4)
+[▶ 영상 재생](https://intorest.tech/font.html#motion) · [MP4 원본 다운로드](https://github.com/bakjonghyo52/intorest-font/raw/refs/heads/main/docs/IntoRest-Star-Type-Music.mp4)
 
 ## 행사 포스터 예시 · 별 보러 가는 밤
 
