@@ -2,11 +2,11 @@
 
 **IntoRest**는 개인과 기업 모두 상업적으로 무료로 쓸 수 있는 한글 제목용 폰트입니다. 12도 기울어진 **기본체**와 곧게 선 **바른체**를 각각 다섯 굵기로 제공합니다. 한글과 영문 대문자, 숫자의 위아래가 맞아 ‘밤 11시 AI’처럼 한 줄에 섞어 써도 높이가 고릅니다.
 
-[**TTF 다운로드**](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-v7.100-TTF.zip) · [**웹폰트 WOFF2 다운로드**](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-v7.100-Web.zip) · [직접 입력해 보기](https://intorest.tech/font.html) · [MIT 라이선스](LICENSE)
+[**TTF 다운로드**](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-v7.100-TTF.zip) · [**웹폰트 WOFF2 다운로드**](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-v7.100-Web.zip) · [직접 입력해 보기](https://intorest.tech/font.html) · [MIT 라이선스](https://github.com/bakjonghyo52/intorest-font/blob/main/LICENSE)
 
 ## 행사 포스터 예시 · 별 보러 가는 밤
 
-![검은 포스터의 굵고 반듯한 두 줄 제목과 파란 포스터의 가늘고 기울어진 제목을 비교한 인토레스트 한글 포스터 두 장](docs/intorest-korean-event-posters.svg)
+![검은 포스터의 굵고 반듯한 두 줄 제목과 파란 포스터의 가늘고 기울어진 제목을 비교한 인토레스트 한글 포스터 두 장](https://raw.githubusercontent.com/bakjonghyo52/intorest-font/main/docs/intorest-korean-event-posters.svg)
 
 같은 행사 제목과 일시를 두 방식으로 배치했습니다. 작은 글씨는 두 포스터 모두 바른체 Regular로 맞췄습니다.
 
@@ -15,7 +15,7 @@
 
 ## PPT 발표 표지와 한글 로고 예시
 
-![파란 발표 슬라이드의 ‘오래 남을 이야기’ 제목과 기본체·바른체로 쓴 ‘밤산책’ 로고 두 가지](docs/intorest-presentation-logo.svg)
+![파란 발표 슬라이드의 ‘오래 남을 이야기’ 제목과 기본체·바른체로 쓴 ‘밤산책’ 로고 두 가지](https://raw.githubusercontent.com/bakjonghyo52/intorest-font/main/docs/intorest-presentation-logo.svg)
 
 ### 발표 슬라이드
 
@@ -27,7 +27,7 @@
 
 ## 기본체와 바른체의 다섯 가지 굵기
 
-![‘별이 빛나는 밤’을 기본체와 바른체로 나란히 쓴 굵기 견본. 위에서 아래로 ExtraLight부터 SemiBold까지 획이 굵어집니다.](docs/specimen.svg)
+![‘별이 빛나는 밤’을 기본체와 바른체로 나란히 쓴 굵기 견본. 위에서 아래로 ExtraLight부터 SemiBold까지 획이 굵어집니다.](https://raw.githubusercontent.com/bakjonghyo52/intorest-font/main/docs/specimen.svg)
 
 | 굵기 | CSS font-weight | 추천 용도 |
 | --- | --- | --- |
@@ -43,8 +43,8 @@
 
 | 사용 환경 | v7.100 배포 파일 | 구성 |
 | --- | --- | --- |
-| Windows · macOS | [설치용 TTF ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-v7.100-TTF.zip) | [TTF 10종](fonts/ttf)과 라이선스 |
-| 웹사이트 | [웹용 WOFF2 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-v7.100-Web.zip) | [WOFF2 10종과 CSS](fonts/woff2), 라이선스 |
+| Windows · macOS | [설치용 TTF ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-v7.100-TTF.zip) | [TTF 10종](https://github.com/bakjonghyo52/intorest-font/tree/main/fonts/ttf)과 라이선스 |
+| 웹사이트 | [웹용 WOFF2 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-v7.100-Web.zip) | [WOFF2 10종과 CSS](https://github.com/bakjonghyo52/intorest-font/tree/main/fonts/woff2), 라이선스 |
 
 ### Windows와 macOS에 설치하기
 
@@ -52,13 +52,25 @@
 2. Windows에서는 파일을 오른쪽 클릭해 **설치**를 선택합니다. macOS에서는 서체 관리자에 파일을 추가합니다.
 3. PowerPoint나 디자인 프로그램을 다시 열고 글꼴 목록에서 **인토레스트** 또는 **IntoRest**를 검색합니다.
 
-### 웹폰트 CSS 적용하기
+### CDN으로 바로 적용하기
 
-웹용 ZIP의 내용을 사이트의 `/fonts/intorest/`에 넣습니다. [intorest.css](fonts/woff2/intorest.css)와 WOFF2 파일은 같은 폴더에 두세요.
+HTML의 `<head>`에 아래 링크를 넣으면 jsDelivr에서 v7.100 웹폰트 CSS를 불러옵니다. 별도 가입이나 파일 설치 없이 사용할 수 있습니다.
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/bakjonghyo52/intorest-font@v7.100/fonts/woff2/intorest.css">
+```
+
+### 직접 호스팅하기
+
+웹용 ZIP의 내용을 사이트의 `/fonts/intorest/`에 넣습니다. [intorest.css](https://github.com/bakjonghyo52/intorest-font/blob/main/fonts/woff2/intorest.css)와 WOFF2 파일은 같은 폴더에 두세요.
 
 ```html
 <link rel="stylesheet" href="/fonts/intorest/intorest.css">
 ```
+
+### CSS에서 서체 선택하기
+
+기본체는 `IntoRest`, 바른체는 `IntoRestUpright`로 지정합니다. 기본체에는 이미 기울기가 있어 `font-style: italic`을 추가할 필요가 없습니다.
 
 ```css
 /* 기본체 · 발표 제목 */
@@ -78,17 +90,17 @@ h1 {
 
 | 항목 | 내용 |
 | --- | --- |
-| Created By | [Bbang.hee yeon, jonghyobak](AUTHORS.txt) |
-| License | [MIT License 전문](LICENSE) |
+| Created By | [Bbang.hee yeon, jonghyobak](https://github.com/bakjonghyo52/intorest-font/blob/main/AUTHORS.txt) |
+| License | [MIT License 전문](https://github.com/bakjonghyo52/intorest-font/blob/main/LICENSE) |
 | 주요 사용처 | 발표 슬라이드, 행사·전시 포스터, 브랜드 로고 |
 | 상업적 이용 | 개인과 기업 모두 홍보물, 광고 영상, 인쇄물 등에 무료로 사용할 수 있습니다. |
 | 수정 및 재배포 | 폰트 파일을 수정하거나 재배포하고 판매할 수 있습니다. 파일의 사본이나 주요 부분을 배포할 때 저작권 표시와 MIT 허가문을 함께 포함해 주세요. |
 
-[공식 사용 안내](https://intorest.tech/font.html#license) · [버전 기록](CHANGELOG.md) · [최신 릴리스](https://github.com/bakjonghyo52/intorest-font/releases/latest) · [문의](mailto:bak@intorest.tech)
+[공식 사용 안내](https://intorest.tech/font.html#license) · [버전 기록](https://github.com/bakjonghyo52/intorest-font/blob/main/CHANGELOG.md) · [최신 릴리스](https://github.com/bakjonghyo52/intorest-font/releases/latest) · [문의](mailto:bak@intorest.tech)
 
 ## IntoRest — Free Korean display font
 
-IntoRest is a Korean display typeface for posters, presentation titles and logos. Choose between a 12° slant and an upright design, each in five weights from ExtraLight to SemiBold. All ten fonts cover 11,172 modern Hangul syllables. Commercial use is permitted under the [MIT License](LICENSE).
+IntoRest is a Korean display typeface for posters, presentation titles and logos. Choose between a 12° slant and an upright design, each in five weights from ExtraLight to SemiBold. All ten fonts cover 11,172 modern Hangul syllables. Commercial use is permitted under the [MIT License](https://github.com/bakjonghyo52/intorest-font/blob/main/LICENSE).
 
 [Download TTF and WOFF2](https://github.com/bakjonghyo52/intorest-font/releases/latest) · [Try IntoRest online](https://intorest.tech/font.html)
 
