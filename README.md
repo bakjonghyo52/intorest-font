@@ -12,6 +12,8 @@
 
 [▶ 영상 재생](https://intorest.tech/font.html#motion) · [MP4 원본 다운로드](https://github.com/bakjonghyo52/intorest-font/raw/refs/heads/main/docs/IntoRest-Star-Type-Music.mp4)
 
+![인토레스트의 별, 쌍별, 팡 기호와 두 디자이너의 GitHub 아이디](https://raw.githubusercontent.com/bakjonghyo52/intorest-font/main/docs/star-glyphs.svg)
+
 ## 행사 포스터 예시 · 별 보러 가는 밤
 
 ![검은 포스터의 굵고 반듯한 두 줄 제목과 파란 포스터의 가늘고 기울어진 제목을 비교한 인토레스트 한글 포스터 두 장](https://raw.githubusercontent.com/bakjonghyo52/intorest-font/main/docs/intorest-korean-event-posters.svg)
@@ -98,7 +100,8 @@ h1 {
 
 | 항목 | 내용 |
 | --- | --- |
-| Created By | [bbang.heeyeon, bakjonghyo52](https://github.com/bakjonghyo52/intorest-font/blob/main/AUTHORS.txt) |
+| Created By | [bbang-heeyeon](https://github.com/bbang-heeyeon), [bakjonghyo52](https://github.com/bakjonghyo52) |
+| [Contributors](https://github.com/bakjonghyo52/intorest-font/graphs/contributors) | [두 서체의 제작자 기록](https://github.com/bakjonghyo52/intorest-font/blob/main/AUTHORS.txt) |
 | License | [MIT License 전문](https://github.com/bakjonghyo52/intorest-font/blob/main/LICENSE) |
 | 주요 사용처 | 발표 슬라이드, 행사·전시 포스터, 브랜드 로고 |
 | 상업적 이용 | 개인과 기업 모두 홍보물, 광고 영상, 인쇄물 등에 무료로 사용할 수 있습니다. |
