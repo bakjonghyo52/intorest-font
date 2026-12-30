@@ -3,7 +3,7 @@
   "version": "7.100.0",
   "description": "IntoRest Korean display webfont in two styles and five weights for posters, presentations and logos",
   "author": "IntoRest <bak@intorest.tech>",
-  "contributors": ["Bbang.hee yeon", "jonghyobak"],
+  "contributors": ["bbang.heeyeon", "bakjonghyo52"],
   "license": "MIT",
   "homepage": "https://intorest.tech/font.html",
   "repository": {"type":"git","url":"git+https://github.com/bakjonghyo52/intorest-font.git"},

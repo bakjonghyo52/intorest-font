@@ -90,7 +90,7 @@ h1 {
 
 | 항목 | 내용 |
 | --- | --- |
-| Created By | [Bbang.hee yeon, jonghyobak](https://github.com/bakjonghyo52/intorest-font/blob/main/AUTHORS.txt) |
+| Created By | [bbang.heeyeon, bakjonghyo52](https://github.com/bakjonghyo52/intorest-font/blob/main/AUTHORS.txt) |
 | License | [MIT License 전문](https://github.com/bakjonghyo52/intorest-font/blob/main/LICENSE) |
 | 주요 사용처 | 발표 슬라이드, 행사·전시 포스터, 브랜드 로고 |
 | 상업적 이용 | 개인과 기업 모두 홍보물, 광고 영상, 인쇄물 등에 무료로 사용할 수 있습니다. |
