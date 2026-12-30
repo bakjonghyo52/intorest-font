@@ -67,7 +67,7 @@
 HTML의 `<head>`에 아래 링크를 넣으면 jsDelivr에서 v7.100 웹폰트 CSS를 불러옵니다. 별도 가입이나 파일 설치 없이 사용할 수 있습니다.
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/bakjonghyo52/intorest-font@v7.100/fonts/woff2/intorest.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/bakjonghyo52/intorest-font@b28c65656a54a49bd92c6148bf99ac7926cda250/fonts/woff2/intorest.css">
 ```
 
 ### 직접 호스팅하기
