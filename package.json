@@ -1,16 +1,42 @@
 {
   "name": "intorest-font",
-  "version": "7.100.0",
+  "version": "7.100.1",
   "description": "IntoRest Korean display webfont in two styles and five weights for posters, presentations and logos",
   "author": "IntoRest <bak@intorest.tech>",
-  "contributors": ["bbang-heeyeon", "bakjonghyo52"],
+  "contributors": [
+    "bbang-heeyeon",
+    "bakjonghyo52"
+  ],
   "license": "MIT",
   "homepage": "https://intorest.tech/font.html",
-  "repository": {"type":"git","url":"git+https://github.com/bakjonghyo52/intorest-font.git"},
-  "keywords": ["intorest","font","korean","hangul","woff2","webfont","typography","인토레스트","한글폰트"],
-  "files": ["fonts/woff2", "AUTHORS.txt"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bakjonghyo52/intorest-font.git"
+  },
+  "keywords": [
+    "intorest",
+    "font",
+    "korean",
+    "hangul",
+    "woff2",
+    "webfont",
+    "typography",
+    "인토레스트",
+    "한글폰트"
+  ],
+  "files": [
+    "fonts/woff2",
+    "AUTHORS.txt",
+    "llms.txt",
+    "skills/intorest-font",
+    "examples"
+  ],
   "main": "fonts/woff2/intorest.css",
   "style": "fonts/woff2/intorest.css",
-  "sideEffects": ["**/*.css"],
-  "publishConfig": {"access":"public"}
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
 }

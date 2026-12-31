@@ -1,0 +1,13 @@
+# IntoRest Font
+
+> Korean display typeface for titles. Slanted IntoRest and upright IntoRestUpright, weights 200–600. MIT. npm install intorest-font
+
+## Usage
+- [Installation and CSS](https://github.com/bakjonghyo52/intorest-font#readme)
+- [Optional agent skill](https://raw.githubusercontent.com/bakjonghyo52/intorest-font/main/skills/intorest-font/SKILL.md)
+- [Typography](https://raw.githubusercontent.com/bakjonghyo52/intorest-font/main/skills/intorest-font/references/typography.md)
+- [Star sequences](https://raw.githubusercontent.com/bakjonghyo52/intorest-font/main/skills/intorest-font/references/special-effects.md)
+- [Layouts](https://raw.githubusercontent.com/bakjonghyo52/intorest-font/main/skills/intorest-font/references/layout-examples.md)
+- [HTML templates](https://github.com/bakjonghyo52/intorest-font/tree/main/examples)
+- [Figma-ready SVGs](https://github.com/bakjonghyo52/intorest-font/tree/main/figma)
+- [License](https://raw.githubusercontent.com/bakjonghyo52/intorest-font/main/LICENSE)

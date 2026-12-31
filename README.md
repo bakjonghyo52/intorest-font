@@ -4,6 +4,54 @@
 
 [**TTF 다운로드**](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-v7.100-TTF.zip) · [**웹폰트 WOFF2 다운로드**](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-v7.100-Web.zip) · [직접 입력해 보기](https://intorest.tech/font.html) · [MIT 라이선스](https://github.com/bakjonghyo52/intorest-font/blob/main/LICENSE)
 
+## AI와 함께 디자인하기
+
+[디자인 키트 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-Design-Kit.zip) · [에이전트 스킬 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-Font-Skill.zip) · [AI용 문서 목록](https://github.com/bakjonghyo52/intorest-font/blob/main/llms.txt)
+
+![별자리 관측회 포스터, AI 소식 카드뉴스, 클릭을 부르는 썸네일](https://raw.githubusercontent.com/bakjonghyo52/intorest-font/main/assets/previews/gallery.png)
+
+| 결과물 | 규격 | 편집 파일 |
+|---|---|---|
+| [유튜브 썸네일](https://github.com/bakjonghyo52/intorest-font/blob/main/assets/previews/youtube-thumbnail.png) | 1280×720 | [HTML](https://github.com/bakjonghyo52/intorest-font/blob/main/examples/youtube-thumbnail.html) · [SVG](https://github.com/bakjonghyo52/intorest-font/blob/main/figma/youtube-thumbnail.svg) |
+| [카드뉴스](https://github.com/bakjonghyo52/intorest-font/blob/main/assets/previews/instagram-carousel.png) | 1080×1350 | [HTML](https://github.com/bakjonghyo52/intorest-font/blob/main/examples/instagram-carousel.html) · [SVG](https://github.com/bakjonghyo52/intorest-font/blob/main/figma/instagram-carousel.svg) |
+| [릴스 커버](https://github.com/bakjonghyo52/intorest-font/blob/main/assets/previews/reels-cover.png) | 1080×1920 | [HTML](https://github.com/bakjonghyo52/intorest-font/blob/main/examples/reels-cover.html) · [SVG](https://github.com/bakjonghyo52/intorest-font/blob/main/figma/reels-cover.svg) |
+| [A3 포스터](https://github.com/bakjonghyo52/intorest-font/blob/main/assets/previews/poster.png) | A3 세로 | [HTML](https://github.com/bakjonghyo52/intorest-font/blob/main/examples/poster.html) · [SVG](https://github.com/bakjonghyo52/intorest-font/blob/main/figma/poster.svg) |
+| [발표 표지](https://github.com/bakjonghyo52/intorest-font/blob/main/assets/previews/presentation.png) | 1920×1080 | [HTML](https://github.com/bakjonghyo52/intorest-font/blob/main/examples/presentation.html) · [SVG](https://github.com/bakjonghyo52/intorest-font/blob/main/figma/presentation.svg) |
+| [로고](https://github.com/bakjonghyo52/intorest-font/blob/main/assets/previews/logo.png) | 1200×600 | [HTML](https://github.com/bakjonghyo52/intorest-font/blob/main/examples/logo.html) · [SVG](https://github.com/bakjonghyo52/intorest-font/blob/main/figma/logo.svg) |
+| [모션](https://github.com/bakjonghyo52/intorest-font/blob/main/assets/previews/motion.mp4) | 1080×1920 | [HTML](https://github.com/bakjonghyo52/intorest-font/blob/main/examples/motion.html) · [SVG](https://github.com/bakjonghyo52/intorest-font/blob/main/figma/motion.svg) |
+
+카드뉴스 [2장](https://github.com/bakjonghyo52/intorest-font/blob/main/examples/carousel-02.html)과 [3장](https://github.com/bakjonghyo52/intorest-font/blob/main/examples/carousel-03.html)도 함께 제공합니다. 키트 압축을 풀고 examples의 HTML을 브라우저로 여세요. 파일 안의 `<text>` 문구와 색상을 바꿀 수 있습니다. Figma에서는 figma 폴더의 SVG를 캔버스로 드래그하세요. 글자는 윤곽선이며 도형과 색을 편집할 수 있습니다. 문구를 다시 입력하려면 TTF를 설치하세요.
+
+### 에이전트에 스킬 추가하기
+
+스킬 ZIP을 풀고 프로젝트 루트에서 필요한 폴더에만 복사하세요. 같은 이름의 기존 스킬이 있다면 먼저 내용을 비교하세요. npm 설치로 에이전트 설정이 변경되지 않습니다.
+
+- Codex 프로젝트 경로는 `.agents/skills/intorest-font/SKILL.md`입니다.
+- Claude Code 프로젝트 경로는 `.claude/skills/intorest-font/SKILL.md`입니다.
+- 다른 도구에는 [SKILL.md](https://github.com/bakjonghyo52/intorest-font/blob/main/skills/intorest-font/SKILL.md)와 [참고 자료](https://github.com/bakjonghyo52/intorest-font/tree/main/skills/intorest-font/references)를 첨부하세요.
+
+> 인토레스트 폰트로 별자리 관측회 포스터를 만들어 줘. 짙은 파랑 바탕에 별 다섯 개를 이어 주고 아래에는 날짜와 장소를 넣을 공간을 남겨 줘. A3로 인쇄할 수 있는 HTML도 함께 만들어 줘.
+
+### npm · React · Next.js
+
+프로젝트 폴더에서 실행합니다.
+
+```sh
+npm i intorest-font
+```
+
+React는 main.jsx 또는 main.tsx, Next.js App Router는 app/layout.tsx에서 CSS를 한 번 불러옵니다.
+
+```jsx
+import 'intorest-font/fonts/woff2/intorest.css'
+
+export function Headline() {
+  return <h1 style={{fontFamily: 'IntoRest, sans-serif', fontWeight: 600}}>별이 팡*!</h1>
+}
+```
+
+`*`는 별, `*+*`는 쌍별, `*!`는 팡입니다. 조합이 지원되지 않으면 인토레스트로 `☆`, `※`를 사용하세요.
+
 ## 15초 모션 포스터 · 별을 찍다
 
 [![별표가 쌍별과 팡으로 바뀌고 검정과 파랑 두 가지 행사 포스터로 이어지는 영상 보기](https://raw.githubusercontent.com/bakjonghyo52/intorest-font/main/docs/star-type.jpg)](https://intorest.tech/font.html#motion)
