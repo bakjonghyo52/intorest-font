@@ -1,0 +1,362 @@
+[
+ {
+  "key": "eclipse",
+  "title": "월식",
+  "eng": "LUNAR ECLIPSE",
+  "colors": [
+   "#101336",
+   "#F8F5E7",
+   "#C09DFF",
+   "#6775F6",
+   "#FFA866"
+  ],
+  "names": [
+   "토성",
+   "천체망원경",
+   "우주선",
+   "초승달",
+   "별자리",
+   "전파위성"
+  ],
+  "copy": "밤의 전시와 과학 행사에 어울립니다. 행성의 그림자가 가는 글자를 지나고 궤도 끝에 빛이 맺힙니다.",
+  "objects": [
+   "<g transform=\"rotate(-24 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"31\" fill=\"#C09DFF\"/><path d=\"M20 43H80L81 51H19ZM23 65H77L71 72H29Z\" fill=\"#6775F6\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M20 43C-15 51 7 60 50 60S115 51 80 43\" fill=\"none\" stroke=\"#F8F5E7\" stroke-width=\"4\"/><g transform=\"translate(86 21) scale(10)\"><path d=\"M0 -1Q.09 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1Z\" fill=\"#FFA866\" stroke=\"none\" stroke-width=\"0\"/></g></g>",
+   "<g transform=\"rotate(-30 50 50)\"><path d=\"M8 41H24V59H8Z\" fill=\"#6775F6\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"22\" y=\"36\" width=\"63\" height=\"28\" rx=\"0\" fill=\"#F8F5E7\"/><rect x=\"33\" y=\"36\" width=\"9\" height=\"28\" rx=\"0\" fill=\"#C09DFF\"/><rect x=\"72\" y=\"31\" width=\"14\" height=\"38\" rx=\"0\" fill=\"#6775F6\"/><rect x=\"85\" y=\"34\" width=\"6\" height=\"32\" rx=\"0\" fill=\"#C09DFF\"/></g><path d=\"M32 92L49 56L69 92M49 58V92\" fill=\"none\" stroke=\"#F8F5E7\" stroke-width=\"4\"/><circle cx=\"49\" cy=\"56\" r=\"7\" fill=\"#FFA866\"/><g transform=\"translate(28 20) scale(11)\"><path d=\"M0 -1Q.09 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1Z\" fill=\"#C09DFF\" stroke=\"none\" stroke-width=\"0\"/></g>",
+   "<g transform=\"rotate(35 50 50)\"><path d=\"M35 58L19 74V86L47 74H55L81 86V74L65 58Z\" fill=\"#6775F6\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M36 74Q21 37 50 5Q79 37 64 74Z\" fill=\"#F8F5E7\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M37 25Q42 13 50 5Q58 13 63 25Z\" fill=\"#C09DFF\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"50\" cy=\"43\" r=\"10\" fill=\"#101336\"/><circle cx=\"53\" cy=\"40\" r=\"4\" fill=\"#6775F6\"/><path d=\"M42 78L50 97L58 78Z\" fill=\"#FFA866\" stroke=\"none\" stroke-width=\"0\"/></g>",
+   "<path d=\"M66 12A41 41 0 1 0 88 66A36 36 0 0 1 66 12Z\" fill=\"#F8F5E7\" stroke=\"none\" stroke-width=\"0\"/><g transform=\"translate(64 37) scale(19)\"><path d=\"M0 -1Q.09 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1Z\" fill=\"#C09DFF\" stroke=\"none\" stroke-width=\"0\"/></g><g transform=\"translate(89 16) scale(7)\"><path d=\"M0 -1Q.09 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1Z\" fill=\"#FFA866\" stroke=\"none\" stroke-width=\"0\"/></g><circle cx=\"28\" cy=\"60\" r=\"5\" fill=\"#C09DFF\"/><circle cx=\"37\" cy=\"72\" r=\"3\" fill=\"#C09DFF\"/>",
+   "<path d=\"M9 70L34 20L53 55L81 32L90 78\" fill=\"none\" stroke=\"#6775F6\" stroke-width=\"3\"/><g transform=\"translate(9 70) scale(8)\"><path d=\"M0 -1Q.09 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1Z\" fill=\"#F8F5E7\" stroke=\"none\" stroke-width=\"0\"/></g><g transform=\"translate(34 20) scale(16)\"><path d=\"M0 -1Q.09 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1Z\" fill=\"#C09DFF\" stroke=\"none\" stroke-width=\"0\"/></g><g transform=\"translate(53 55) scale(10)\"><path d=\"M0 -1Q.09 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1Z\" fill=\"#FFA866\" stroke=\"none\" stroke-width=\"0\"/></g><g transform=\"translate(81 32) scale(14)\"><path d=\"M0 -1Q.09 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1Z\" fill=\"#F8F5E7\" stroke=\"none\" stroke-width=\"0\"/></g><g transform=\"translate(90 78) scale(8)\"><path d=\"M0 -1Q.09 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1Z\" fill=\"#C09DFF\" stroke=\"none\" stroke-width=\"0\"/></g>",
+   "<g transform=\"rotate(-30 50 50)\"><rect x=\"4\" y=\"36\" width=\"92\" height=\"28\" rx=\"0\" fill=\"#6775F6\"/><path d=\"M14 36V64M24 36V64M77 36V64M87 36V64M4 50H96\" fill=\"none\" stroke=\"#101336\" stroke-width=\"2\"/><rect x=\"34\" y=\"26\" width=\"32\" height=\"48\" rx=\"5\" fill=\"#F8F5E7\"/><rect x=\"34\" y=\"56\" width=\"32\" height=\"10\" rx=\"0\" fill=\"#C09DFF\"/><path d=\"M30 21A22 18 0 0 0 70 21Z\" fill=\"#FFA866\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"50\" cy=\"15\" r=\"4\" fill=\"#F8F5E7\"/></g>"
+  ],
+  "weight": 200,
+  "face": "기본체",
+  "style": "ExtraLight",
+  "letters": [
+   "M215 522Q177 522 149.0 541.0Q121 560 109.0 591.5Q97 623 105 661Q114 699 139.5 730.5Q165 762 200.5 781.0Q236 800 274 800H634Q672 800 700.0 781.0Q728 762 740.0 730.5Q752 699 743 661Q735 623 709.5 591.5Q684 560 648.5 541.0Q613 522 575 522ZM223 558H583Q611 558 637.5 572.0Q664 586 682.5 609.5Q701 633 707 661Q714 689 705.0 712.5Q696 736 675.5 750.0Q655 764 626 764H266Q238 764 211.5 750.0Q185 736 166.5 712.5Q148 689 141 661Q135 633 144.0 609.5Q153 586 173.5 572.0Q194 558 223 558ZM20 258 27 294H867L832 129H28L9 36H813L805 0H-35L0 165H804L824 258ZM54 418 61 454H699L692 418H263L242 320H206L227 418ZM837 320 839 328H599L607 364H846L939 800H975L873 320Z",
+   "M514 786 761 322H717L488 750L78 322H33L478 786L481 800H517ZM12 222 20 258H860L805 0H769L816 222ZM837 322 939 800H975L873 322Z"
+  ]
+ },
+ {
+  "key": "voyage",
+  "title": "항해",
+  "eng": "OPEN WATER",
+  "colors": [
+   "#BEE5FA",
+   "#123875",
+   "#FF542F",
+   "#FFFDF1",
+   "#3996EF"
+  ],
+  "names": [
+   "돛단배",
+   "등대",
+   "닻",
+   "구명환",
+   "종이배",
+   "파도"
+  ],
+  "copy": "여행 릴스와 여름 축제에 쓰세요. 두 음절이 서로 다른 시간에 물결을 타고 돛단배가 수평선을 가릅니다.",
+  "objects": [
+   "<path d=\"M6 68H94L77 86H24Z\" fill=\"#123875\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M47 6V63H8Z\" fill=\"#FF542F\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M53 16Q85 33 88 63H53Z\" fill=\"#FFFDF1\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M34 78H68\" fill=\"none\" stroke=\"#FFFDF1\" stroke-width=\"3\"/><path d=\"M55 6L77 12L55 16Z\" fill=\"#123875\" stroke=\"none\" stroke-width=\"0\"/>",
+   "<path d=\"M39 34H61L74 87H26Z\" fill=\"#FFFDF1\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M38 40H63L66 53H35ZM31 68H69L72 80H28Z\" fill=\"#FF542F\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"17\" y=\"86\" width=\"66\" height=\"8\" rx=\"0\" fill=\"#123875\"/><rect x=\"35\" y=\"14\" width=\"30\" height=\"20\" rx=\"0\" fill=\"#123875\"/><rect x=\"42\" y=\"19\" width=\"16\" height=\"10\" rx=\"0\" fill=\"#FFFDF1\"/><path d=\"M27 14L50 3L73 14Z\" fill=\"#FF542F\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M32 21L5 13V35L32 28ZM68 21L95 13V35L68 28Z\" fill=\"#3996EF\" stroke=\"none\" stroke-width=\"0\"/>",
+   "<circle cx=\"50\" cy=\"21\" r=\"12\" fill=\"none\" stroke=\"#123875\" stroke-width=\"7\"/><path d=\"M50 31V85M26 42H74M13 56Q50 116 87 56\" fill=\"none\" stroke=\"#123875\" stroke-width=\"8\"/><path d=\"M4 47L30 54L9 71ZM96 47L70 54L91 71Z\" fill=\"#FF542F\" stroke=\"none\" stroke-width=\"0\"/>",
+   "<circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#FFFDF1\" stroke-width=\"21\"/><g transform=\"rotate(0.0 50 50)\"><path d=\"M36 10Q50 5 64 10L57 30Q50 27 43 30Z\" fill=\"#FF542F\" stroke=\"none\" stroke-width=\"0\"/></g><g transform=\"rotate(90.0 50 50)\"><path d=\"M36 10Q50 5 64 10L57 30Q50 27 43 30Z\" fill=\"#FF542F\" stroke=\"none\" stroke-width=\"0\"/></g><g transform=\"rotate(180.0 50 50)\"><path d=\"M36 10Q50 5 64 10L57 30Q50 27 43 30Z\" fill=\"#FF542F\" stroke=\"none\" stroke-width=\"0\"/></g><g transform=\"rotate(270.0 50 50)\"><path d=\"M36 10Q50 5 64 10L57 30Q50 27 43 30Z\" fill=\"#FF542F\" stroke=\"none\" stroke-width=\"0\"/></g><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"none\" stroke=\"#123875\" stroke-width=\"2\"/>",
+   "<path d=\"M4 38L50 21L96 38L71 78H27Z\" fill=\"#FFFDF1\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M4 38L50 55L96 38L70 77H28Z\" fill=\"#123875\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M24 54L48 21L74 54Z\" fill=\"#FF542F\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M48 21L49 54H74Z\" fill=\"#3996EF\" stroke=\"none\" stroke-width=\"0\"/>",
+   "<path d=\"M4 74Q18 6 65 18Q85 20 88 46Q68 30 60 48Q55 67 96 70Q61 99 4 74Z\" fill=\"#3996EF\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M4 74Q40 69 43 41Q51 78 96 70Q61 99 4 74Z\" fill=\"#123875\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"83\" cy=\"57\" r=\"5\" fill=\"#FFFDF1\"/><circle cx=\"64\" cy=\"8\" r=\"4\" fill=\"#FF542F\"/>"
+  ],
+  "weight": 300,
+  "face": "기본체",
+  "style": "Light",
+  "letters": [
+   "M121 0Q78 0 47.0 21.0Q16 42 2.5 77.5Q-11 113 -2 156Q7 199 35.5 234.5Q64 270 104.0 291.0Q144 312 187 312H631Q674 312 705.0 291.0Q736 270 749.5 234.5Q763 199 754 156Q745 113 716.5 77.5Q688 42 648.0 21.0Q608 0 565 0ZM216 364Q168 364 133.5 387.5Q99 411 84.0 450.5Q69 490 79 538Q87 574 107.0 605.5Q127 637 156.0 661.0Q185 685 219.5 698.5Q254 712 290 712H576Q624 712 658.5 688.5Q693 665 708.0 625.5Q723 586 713 538Q706 502 685.5 470.5Q665 439 636.0 415.0Q607 391 573.0 377.5Q539 364 503 364ZM135 68H579Q604 68 626.5 80.0Q649 92 665.0 112.0Q681 132 686 156Q691 180 683.5 200.0Q676 220 658.5 232.0Q641 244 617 244H173Q149 244 126.5 232.0Q104 220 87.5 200.0Q71 180 66 156Q61 132 68.5 112.0Q76 92 93.5 80.0Q111 68 135 68ZM231 432H517Q546 432 573.0 446.5Q600 461 619.5 485.0Q639 509 645 538Q652 567 642.5 591.0Q633 615 612.0 629.5Q591 644 562 644H276Q246 644 219.0 629.5Q192 615 173.0 591.0Q154 567 147 538Q141 509 150.0 485.0Q159 461 180.0 446.5Q201 432 231 432ZM121 732 135 800H418L430 854H498L486 800H769L755 732ZM730 364 823 800H891L852 616H936L921 548H837L798 364Z",
+   "M260 0Q199 0 150.5 23.0Q102 46 70.0 86.5Q38 127 26.5 180.5Q15 234 28 295L54 417Q67 478 101.0 531.5Q135 585 184.0 625.5Q233 666 291.5 689.0Q350 712 411 712Q472 712 521.0 689.0Q570 666 601.5 625.5Q633 585 645.0 531.5Q657 478 644 417L618 295Q605 234 570.5 180.5Q536 127 487.0 86.5Q438 46 379.5 23.0Q321 0 260 0ZM274 68Q321 68 366.0 85.5Q411 103 449.0 134.5Q487 166 513.5 207.0Q540 248 550 295L576 417Q586 464 577.0 505.0Q568 546 543.5 577.0Q519 608 481.5 626.0Q444 644 397 644Q350 644 305.0 626.0Q260 608 222.0 577.0Q184 546 158.0 505.0Q132 464 122 417L96 295Q86 248 94.5 207.0Q103 166 128.0 134.5Q153 103 190.0 85.5Q227 68 274 68ZM609 0 779 800H845L767 434H831L909 800H975L805 0H739L817 366H753L675 0ZM121 732 135 800H396L408 854H476L464 800H725L711 732Z"
+  ]
+ },
+ {
+  "key": "picnic",
+  "title": "소풍",
+  "eng": "SUNDAY CLUB",
+  "colors": [
+   "#FFF1CD",
+   "#124935",
+   "#EC502F",
+   "#FFB820",
+   "#FFFFF4"
+  ],
+  "names": [
+   "피크닉바구니",
+   "자전거",
+   "꽃",
+   "샌드위치",
+   "과일",
+   "플라스크"
+  ],
+  "copy": "마켓과 야외 행사의 밝은 분위기를 살립니다. 제목이 발걸음에 맞춰 번갈아 뛰고 꽃잎이 뒤따릅니다.",
+  "objects": [
+   "<path d=\"M24 51Q26 -12 59 23Q69 35 72 51\" fill=\"none\" stroke=\"#124935\" stroke-width=\"7\"/><path d=\"M8 40H92L80 86H20Z\" fill=\"#FFB820\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"8\" y=\"38\" width=\"84\" height=\"10\" rx=\"0\" fill=\"#124935\"/><rect x=\"25\" y=\"51\" width=\"6\" height=\"30\" rx=\"0\" fill=\"#EC502F\"/><rect x=\"39\" y=\"51\" width=\"6\" height=\"30\" rx=\"0\" fill=\"#EC502F\"/><rect x=\"53\" y=\"51\" width=\"6\" height=\"30\" rx=\"0\" fill=\"#EC502F\"/><rect x=\"67\" y=\"51\" width=\"6\" height=\"30\" rx=\"0\" fill=\"#EC502F\"/><path d=\"M55 32H91V66L73 58L55 66Z\" fill=\"#EC502F\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M55 44H91M66 32V61M80 32V61\" fill=\"none\" stroke=\"#FFFFF4\" stroke-width=\"3\"/>",
+   "<circle cx=\"23\" cy=\"66\" r=\"19\" fill=\"none\" stroke=\"#124935\" stroke-width=\"6\"/><circle cx=\"77\" cy=\"66\" r=\"19\" fill=\"none\" stroke=\"#124935\" stroke-width=\"6\"/><path d=\"M23 66L41 36L53 66H23M41 36H68L53 66M77 66L65 22H80M41 36L37 24\" fill=\"none\" stroke=\"#EC502F\" stroke-width=\"5\"/><path d=\"M25 24H46\" fill=\"none\" stroke=\"#124935\" stroke-width=\"6\"/><circle cx=\"53\" cy=\"66\" r=\"6\" fill=\"#FFB820\"/>",
+   "<path d=\"M50 43V96\" fill=\"none\" stroke=\"#124935\" stroke-width=\"6\"/><path d=\"M50 88Q45 68 21 67Q22 85 50 88M50 76Q77 76 80 55Q54 56 50 76\" fill=\"#124935\" stroke=\"none\" stroke-width=\"0\"/><g transform=\"translate(8 -4) scale(.84)\"><g transform=\"rotate(0.0 50 50)\"><circle cx=\"50\" cy=\"25\" r=\"18\" fill=\"#EC502F\"/></g><g transform=\"rotate(60.0 50 50)\"><circle cx=\"50\" cy=\"25\" r=\"18\" fill=\"#EC502F\"/></g><g transform=\"rotate(120.0 50 50)\"><circle cx=\"50\" cy=\"25\" r=\"18\" fill=\"#EC502F\"/></g><g transform=\"rotate(180.0 50 50)\"><circle cx=\"50\" cy=\"25\" r=\"18\" fill=\"#EC502F\"/></g><g transform=\"rotate(240.0 50 50)\"><circle cx=\"50\" cy=\"25\" r=\"18\" fill=\"#EC502F\"/></g><g transform=\"rotate(300.0 50 50)\"><circle cx=\"50\" cy=\"25\" r=\"18\" fill=\"#EC502F\"/></g><circle cx=\"50\" cy=\"50\" r=\"16\" fill=\"#FFB820\"/></g>",
+   "<path d=\"M5 73V61L71 30L95 46V66L29 89Z\" fill=\"#124935\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M5 52L66 23L95 45L31 76Z\" fill=\"#EC502F\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M5 49L64 13L94 40L31 67Z\" fill=\"#FFB820\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M13 49L63 20L85 39L31 60Z\" fill=\"#FFFFF4\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"47\" cy=\"38\" r=\"3\" fill=\"#EC502F\"/><circle cx=\"55\" cy=\"44\" r=\"3\" fill=\"#EC502F\"/>",
+   "<circle cx=\"46\" cy=\"56\" r=\"37\" fill=\"#EC502F\"/><path d=\"M46 24Q42 5 79 7Q76 30 46 24\" fill=\"#124935\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M47 30L37 10\" fill=\"none\" stroke=\"#124935\" stroke-width=\"5\"/><path d=\"M44 51H96A26 26 0 0 1 44 51Z\" fill=\"#FFFFF4\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M49 54H91A21 21 0 0 1 49 54Z\" fill=\"#FFB820\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M70 53V76M70 53L55 68M70 53L85 68\" fill=\"none\" stroke=\"#FFFFF4\" stroke-width=\"2\"/>",
+   "<g transform=\"rotate(18 50 50)\"><rect x=\"28\" y=\"16\" width=\"44\" height=\"77\" rx=\"10\" fill=\"#124935\"/><rect x=\"32\" y=\"5\" width=\"36\" height=\"15\" rx=\"3\" fill=\"#EC502F\"/><rect x=\"28\" y=\"36\" width=\"44\" height=\"35\" rx=\"0\" fill=\"#FFB820\"/><g transform=\"translate(50 53) scale(14)\"><path d=\"M0 -1Q.09 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1Z\" fill=\"#FFFFF4\" stroke=\"none\" stroke-width=\"0\"/></g></g>"
+  ],
+  "weight": 400,
+  "face": "기본체",
+  "style": "Regular",
+  "letters": [
+   "M597 762 864 278H738L526 663L150 278H24L497 762L505 800H605ZM-35 0 -14 100H356L394 278H494L456 100H826L805 0Z",
+   "M68 486 88 580H245L272 706H115L135 800H975L955 706H799L772 580H928L908 486ZM103 0Q65 0 37.5 18.5Q10 37 -2.0 68.5Q-14 100 -6 138Q2 176 27.5 207.5Q53 239 88.5 257.5Q124 276 162 276H726Q764 276 791.0 257.5Q818 239 830.0 207.5Q842 176 834 138Q826 100 801.0 68.5Q776 37 740.5 18.5Q705 0 667 0ZM43 368 62 456H902L883 368H510L497 308H403L416 368ZM123 94H687Q705 94 720.5 107.0Q736 120 740 138Q744 156 734.0 169.0Q724 182 706 182H142Q123 182 107.5 169.0Q92 156 88 138Q84 120 94.5 107.0Q105 94 123 94ZM339 580H678L705 706H366Z"
+  ]
+ },
+ {
+  "key": "groove",
+  "title": "재생",
+  "eng": "SIDE A",
+  "colors": [
+   "#FF84AC",
+   "#281234",
+   "#FFE268",
+   "#FFF9EF",
+   "#F23838"
+  ],
+  "names": [
+   "바이닐",
+   "턴테이블",
+   "카세트",
+   "헤드폰",
+   "음표",
+   "마이크"
+  ],
+  "copy": "플레이리스트와 공연 티저에 맞춘 레코드 그래픽입니다. 바늘이 닿는 순간 글자와 레벨 미터가 함께 반응합니다.",
+  "objects": [
+   "<circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"#281234\"/><circle cx=\"50\" cy=\"50\" r=\"37\" fill=\"none\" stroke=\"#FFF9EF\" stroke-width=\"1.6\"/><circle cx=\"50\" cy=\"50\" r=\"31\" fill=\"none\" stroke=\"#FFF9EF\" stroke-width=\"1\"/><circle cx=\"50\" cy=\"50\" r=\"19\" fill=\"#FFE268\"/><circle cx=\"50\" cy=\"50\" r=\"5\" fill=\"#281234\"/><path d=\"M52 25L58 9L72 15L63 28Z\" fill=\"#FFF9EF\" stroke=\"none\" stroke-width=\"0\"/>",
+   "<rect x=\"3\" y=\"10\" width=\"94\" height=\"80\" rx=\"8\" fill=\"#FFE268\"/><circle cx=\"41\" cy=\"50\" r=\"32\" fill=\"#281234\"/><circle cx=\"41\" cy=\"50\" r=\"25\" fill=\"none\" stroke=\"#FFF9EF\" stroke-width=\"1\"/><circle cx=\"41\" cy=\"50\" r=\"12\" fill=\"#F23838\"/><circle cx=\"41\" cy=\"50\" r=\"3\" fill=\"#FFF9EF\"/><path d=\"M82 26V56L67 74\" fill=\"none\" stroke=\"#281234\" stroke-width=\"5\"/><circle cx=\"82\" cy=\"26\" r=\"7\" fill=\"#FFF9EF\"/><rect x=\"57\" y=\"71\" width=\"14\" height=\"7\" rx=\"0\" fill=\"#281234\"/>",
+   "<g transform=\"rotate(-10 50 50)\"><rect x=\"5\" y=\"19\" width=\"90\" height=\"62\" rx=\"7\" fill=\"#281234\"/><rect x=\"11\" y=\"25\" width=\"78\" height=\"38\" rx=\"4\" fill=\"#FFF9EF\"/><rect x=\"20\" y=\"34\" width=\"60\" height=\"20\" rx=\"10\" fill=\"#FFE268\"/><circle cx=\"31\" cy=\"44\" r=\"7\" fill=\"#281234\"/><circle cx=\"69\" cy=\"44\" r=\"7\" fill=\"#281234\"/><path d=\"M25 81L32 68H68L75 81Z\" fill=\"#F23838\" stroke=\"none\" stroke-width=\"0\"/></g>",
+   "<path d=\"M13 65V49A37 37 0 0 1 87 49V65\" fill=\"none\" stroke=\"#281234\" stroke-width=\"9\"/><rect x=\"6\" y=\"50\" width=\"23\" height=\"36\" rx=\"9\" fill=\"#FFE268\"/><rect x=\"71\" y=\"50\" width=\"23\" height=\"36\" rx=\"9\" fill=\"#FFE268\"/><rect x=\"24\" y=\"46\" width=\"11\" height=\"45\" rx=\"5\" fill=\"#281234\"/><rect x=\"65\" y=\"46\" width=\"11\" height=\"45\" rx=\"5\" fill=\"#281234\"/>",
+   "<path d=\"M28 21L84 8V69H76V32L36 42V78H28Z\" fill=\"#281234\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"23\" cy=\"76\" r=\"14\" fill=\"#281234\"/><circle cx=\"71\" cy=\"66\" r=\"14\" fill=\"#281234\"/><g transform=\"translate(50 62) scale(9)\"><path d=\"M0 -1Q.09 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1Z\" fill=\"#FFF9EF\" stroke=\"none\" stroke-width=\"0\"/></g>",
+   "<g transform=\"rotate(22 50 50)\"><rect x=\"37\" y=\"6\" width=\"26\" height=\"54\" rx=\"13\" fill=\"#281234\"/><path d=\"M26 36V47A24 24 0 0 0 74 47V36M50 71V90M30 90H70\" fill=\"none\" stroke=\"#281234\" stroke-width=\"6\"/><rect x=\"37\" y=\"19\" width=\"16\" height=\"3\" rx=\"0\" fill=\"#FFE268\"/><rect x=\"37\" y=\"28\" width=\"16\" height=\"3\" rx=\"0\" fill=\"#FFE268\"/><rect x=\"37\" y=\"37\" width=\"16\" height=\"3\" rx=\"0\" fill=\"#FFE268\"/><g transform=\"translate(81 22) scale(11)\"><path d=\"M0 -1Q.09 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1Z\" fill=\"#FFF9EF\" stroke=\"none\" stroke-width=\"0\"/></g></g>"
+  ],
+  "weight": 500,
+  "face": "기본체",
+  "style": "Medium",
+  "letters": [
+   "M116 690 139 800H656L633 690H440L486 0H370L336 510L85 0H-31L309 690ZM539 0 710 800H809L735 455H799L872 800H971L801 0H702L775 345H712L639 0Z",
+   "M123 0Q81 0 50.5 21.0Q20 42 6.5 77.5Q-7 113 2 156Q11 199 39.5 234.5Q68 270 107.5 291.0Q147 312 190 312H713Q755 312 786.0 291.0Q817 270 830.0 234.5Q843 199 834 156Q825 113 796.5 77.5Q768 42 728.5 21.0Q689 0 646 0ZM443 752 563 364H437L359 618L172 364H46L332 752L342 800H453ZM617 364 710 800H809L774 637H837L872 800H971L878 364H779L814 527H751L716 364ZM152 110H665Q684 110 700.0 123.5Q716 137 720 156Q724 175 713.5 188.5Q703 202 684 202H171Q153 202 136.5 188.5Q120 175 116 156Q112 137 122.5 123.5Q133 110 152 110Z"
+  ]
+ },
+ {
+  "key": "ignite",
+  "title": "점화",
+  "eng": "FULL THROTTLE",
+  "colors": [
+   "#223DEA",
+   "#FFFBE4",
+   "#E1FF34",
+   "#FF572F",
+   "#151642"
+  ],
+  "names": [
+   "불꽃",
+   "레이싱헬멧",
+   "체커기",
+   "스피드미터",
+   "번개",
+   "스파크"
+  ],
+  "copy": "출시 카운트다운에 맞춘 강한 대비입니다. 점화 순간 글자의 윤곽이 여러 겹으로 퍼졌다 한 획으로 합쳐집니다.",
+  "objects": [
+   "<path d=\"M46 3Q100 47 77 78Q62 101 28 88Q3 72 20 26L31 43Q47 31 46 3Z\" fill=\"#FF572F\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M51 38Q86 80 49 90Q25 88 32 62L42 69Z\" fill=\"#E1FF34\" stroke=\"none\" stroke-width=\"0\"/>",
+   "<path d=\"M12 76Q-1 12 54 13Q91 16 94 55H48L56 64H91L96 85H29Z\" fill=\"#FFFBE4\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M34 43H92L94 56H46L56 64H47Z\" fill=\"#151642\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"33\" cy=\"50\" r=\"8\" fill=\"#FF572F\"/><path d=\"M14 39L36 13H54L22 39Z\" fill=\"#E1FF34\" stroke=\"none\" stroke-width=\"0\"/>",
+   "<g transform=\"rotate(12 50 50)\"><rect x=\"11\" y=\"8\" width=\"6\" height=\"86\" rx=\"0\" fill=\"#FFFBE4\"/><rect x=\"17\" y=\"9\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#151642\"/><rect x=\"35\" y=\"9\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#FFFBE4\"/><rect x=\"53\" y=\"9\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#151642\"/><rect x=\"71\" y=\"9\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#FFFBE4\"/><rect x=\"17\" y=\"27\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#FFFBE4\"/><rect x=\"35\" y=\"27\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#151642\"/><rect x=\"53\" y=\"27\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#FFFBE4\"/><rect x=\"71\" y=\"27\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#151642\"/><rect x=\"17\" y=\"45\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#151642\"/><rect x=\"35\" y=\"45\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#FFFBE4\"/><rect x=\"53\" y=\"45\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#151642\"/><rect x=\"71\" y=\"45\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#FFFBE4\"/></g>",
+   "<path d=\"M6 71A44 44 0 1 1 94 71H6Z\" fill=\"#151642\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M16 62A34 34 0 0 1 84 62\" fill=\"none\" stroke=\"#E1FF34\" stroke-width=\"7\"/><path d=\"M45 58L92 18L55 68Z\" fill=\"#FF572F\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"50\" cy=\"62\" r=\"9\" fill=\"#FFFBE4\"/><rect x=\"32\" y=\"78\" width=\"36\" height=\"7\" rx=\"0\" fill=\"#FFFBE4\"/>",
+   "<path d=\"M54 4H89L59 40H91L19 97L38 55H11Z\" fill=\"#E1FF34\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M23 30L38 4H29L10 30Z\" fill=\"#FF572F\" stroke=\"none\" stroke-width=\"0\"/>",
+   "<path d=\"M98.0,50.0 79.0,57.8 91.6,74.0 71.2,71.2 74.0,91.6 57.8,79.0 50.0,98.0 42.2,79.0 26.0,91.6 28.8,71.2 8.4,74.0 21.0,57.8 2.0,50.0 21.0,42.2 8.4,26.0 28.8,28.8 26.0,8.4 42.2,21.0 50.0,2.0 57.8,21.0 74.0,8.4 71.2,28.8 91.6,26.0 79.0,42.2Z\" fill=\"#FF572F\" stroke=\"none\" stroke-width=\"0\"/><g transform=\"translate(50 50) scale(31)\"><path d=\"M0 -1Q.09 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1Z\" fill=\"#E1FF34\" stroke=\"none\" stroke-width=\"0\"/></g>"
+  ],
+  "weight": 600,
+  "face": "기본체",
+  "style": "SemiBold",
+  "letters": [
+   "M-27 0 39 312H863L797 0ZM118 680 143 800H677L651 680H472L584 364H442L364 585L192 364H50L297 680ZM747 364 780 522H671L696 642H806L839 800H967L874 364ZM695 120 710 192H141L126 120Z",
+   "M-27 0 -2 120H215L249 278H212Q162 278 126.5 302.5Q91 327 75.5 368.5Q60 410 71 461Q79 499 100.0 532.0Q121 565 151.0 590.5Q181 616 216.5 630.0Q252 644 289 644H491Q541 644 576.5 619.5Q612 595 627.5 553.5Q643 512 632 461Q624 423 603.0 390.0Q582 357 552.0 331.5Q522 306 486.5 292.0Q451 278 414 278H376L343 120H560L534 0ZM587 0 757 800H885L812 460H895L869 340H787L715 0ZM118 680 143 800H360L371 854H499L487 800H704L679 680ZM247 398H429Q455 398 477.0 416.5Q499 435 505 461Q510 487 496.0 505.5Q482 524 456 524H274Q248 524 226.0 505.5Q204 487 198 461Q193 435 207.0 416.5Q221 398 247 398Z"
+  ]
+ },
+ {
+  "key": "focus",
+  "title": "초점",
+  "eng": "OPTICAL LAB",
+  "colors": [
+   "#E7EEE9",
+   "#152C48",
+   "#F44D2F",
+   "#81A2BB",
+   "#FFFFF8"
+  ],
+  "names": [
+   "카메라",
+   "조리개",
+   "필름",
+   "롤필름",
+   "프레임",
+   "렌즈"
+  ],
+  "copy": "사진전과 스튜디오 타이틀에 적합합니다. 조리개가 닫힐 때 흩어진 글자의 윤곽이 초점 안으로 모입니다.",
+  "objects": [
+   "<rect x=\"6\" y=\"27\" width=\"88\" height=\"57\" rx=\"6\" fill=\"#152C48\"/><path d=\"M25 28L33 16H65L74 29Z\" fill=\"#152C48\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"11\" y=\"19\" width=\"13\" height=\"6\" rx=\"0\" fill=\"#F44D2F\"/><circle cx=\"52\" cy=\"55\" r=\"24\" fill=\"#FFFFF8\"/><circle cx=\"52\" cy=\"55\" r=\"19\" fill=\"#81A2BB\"/><circle cx=\"52\" cy=\"55\" r=\"13\" fill=\"#152C48\"/><circle cx=\"58\" cy=\"49\" r=\"5\" fill=\"#FFFFF8\"/><rect x=\"77\" y=\"33\" width=\"10\" height=\"6\" rx=\"0\" fill=\"#F44D2F\"/>",
+   "<g transform=\"rotate(0.0 50 50)\"><path d=\"M50 7A43 43 0 0 1 85 25H37Z\" fill=\"#152C48\" stroke=\"none\" stroke-width=\"0\"/></g><g transform=\"rotate(60.0 50 50)\"><path d=\"M50 7A43 43 0 0 1 85 25H37Z\" fill=\"#152C48\" stroke=\"none\" stroke-width=\"0\"/></g><g transform=\"rotate(120.0 50 50)\"><path d=\"M50 7A43 43 0 0 1 85 25H37Z\" fill=\"#152C48\" stroke=\"none\" stroke-width=\"0\"/></g><g transform=\"rotate(180.0 50 50)\"><path d=\"M50 7A43 43 0 0 1 85 25H37Z\" fill=\"#152C48\" stroke=\"none\" stroke-width=\"0\"/></g><g transform=\"rotate(240.0 50 50)\"><path d=\"M50 7A43 43 0 0 1 85 25H37Z\" fill=\"#152C48\" stroke=\"none\" stroke-width=\"0\"/></g><g transform=\"rotate(300.0 50 50)\"><path d=\"M50 7A43 43 0 0 1 85 25H37Z\" fill=\"#152C48\" stroke=\"none\" stroke-width=\"0\"/></g><circle cx=\"50\" cy=\"50\" r=\"18\" fill=\"none\" stroke=\"#F44D2F\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"50\" r=\"4\" fill=\"#F44D2F\"/>",
+   "<g transform=\"rotate(-15 50 50)\"><rect x=\"8\" y=\"20\" width=\"84\" height=\"60\" rx=\"0\" fill=\"#152C48\"/><rect x=\"13\" y=\"31\" width=\"35\" height=\"38\" rx=\"0\" fill=\"#81A2BB\"/><rect x=\"52\" y=\"31\" width=\"35\" height=\"38\" rx=\"0\" fill=\"#FFFFF8\"/><rect x=\"13\" y=\"23\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#E7EEE9\"/><rect x=\"13\" y=\"72\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#E7EEE9\"/><rect x=\"23\" y=\"23\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#E7EEE9\"/><rect x=\"23\" y=\"72\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#E7EEE9\"/><rect x=\"33\" y=\"23\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#E7EEE9\"/><rect x=\"33\" y=\"72\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#E7EEE9\"/><rect x=\"43\" y=\"23\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#E7EEE9\"/><rect x=\"43\" y=\"72\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#E7EEE9\"/><rect x=\"53\" y=\"23\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#E7EEE9\"/><rect x=\"53\" y=\"72\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#E7EEE9\"/><rect x=\"63\" y=\"23\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#E7EEE9\"/><rect x=\"63\" y=\"72\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#E7EEE9\"/><rect x=\"73\" y=\"23\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#E7EEE9\"/><rect x=\"73\" y=\"72\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#E7EEE9\"/><rect x=\"83\" y=\"23\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#E7EEE9\"/><rect x=\"83\" y=\"72\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#E7EEE9\"/><circle cx=\"65\" cy=\"43\" r=\"6\" fill=\"#F44D2F\"/><path d=\"M53 67L69 53L78 59L88 46V68Z\" fill=\"#152C48\" stroke=\"none\" stroke-width=\"0\"/></g>",
+   "<rect x=\"13\" y=\"14\" width=\"43\" height=\"73\" rx=\"5\" fill=\"#152C48\"/><rect x=\"13\" y=\"24\" width=\"43\" height=\"52\" rx=\"0\" fill=\"#F44D2F\"/><rect x=\"56\" y=\"25\" width=\"32\" height=\"50\" rx=\"0\" fill=\"#81A2BB\"/><rect x=\"61\" y=\"29\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#FFFFF8\"/><rect x=\"61\" y=\"66\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#FFFFF8\"/><rect x=\"70\" y=\"29\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#FFFFF8\"/><rect x=\"70\" y=\"66\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#FFFFF8\"/><rect x=\"79\" y=\"29\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#FFFFF8\"/><rect x=\"79\" y=\"66\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#FFFFF8\"/><g transform=\"translate(34 50) scale(17)\"><path d=\"M0 -1Q.09 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1Z\" fill=\"#FFFFF8\" stroke=\"none\" stroke-width=\"0\"/></g>",
+   "<g transform=\"rotate(0.0 50 50)\"><path d=\"M11 33V11H33\" fill=\"none\" stroke=\"#152C48\" stroke-width=\"4\"/></g><g transform=\"rotate(90.0 50 50)\"><path d=\"M11 33V11H33\" fill=\"none\" stroke=\"#152C48\" stroke-width=\"4\"/></g><g transform=\"rotate(180.0 50 50)\"><path d=\"M11 33V11H33\" fill=\"none\" stroke=\"#152C48\" stroke-width=\"4\"/></g><g transform=\"rotate(270.0 50 50)\"><path d=\"M11 33V11H33\" fill=\"none\" stroke=\"#152C48\" stroke-width=\"4\"/></g><path d=\"M6 50H94M50 6V94\" fill=\"none\" stroke=\"#81A2BB\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"50\" r=\"24\" fill=\"none\" stroke=\"#F44D2F\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"50\" r=\"4\" fill=\"#152C48\"/>",
+   "<circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\" stroke=\"#152C48\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"50\" r=\"28\" fill=\"none\" stroke=\"#81A2BB\" stroke-width=\"2\"/><g transform=\"rotate(0.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(15.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(30.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(45.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(60.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(75.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(90.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(105.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(120.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(135.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(150.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(165.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(180.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(195.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(210.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(225.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(240.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(255.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(270.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(285.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(300.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(315.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(330.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><g transform=\"rotate(345.0 50 50)\"><rect x=\"49\" y=\"11\" width=\"2\" height=\"7\" rx=\"0\" fill=\"#152C48\"/></g><path d=\"M29 50A21 21 0 0 1 71 50Z\" fill=\"#F44D2F\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M29 50A21 21 0 0 0 71 50Z\" fill=\"#152C48\" stroke=\"none\" stroke-width=\"0\"/>"
+  ],
+  "weight": 200,
+  "face": "바른체",
+  "style": "ExtraLight",
+  "letters": [
+   "M50 764V800H452V854H488V800H890V764H500L890 278H844L470 744L96 278H50L440 764ZM50 0V36H452V278H488V36H890V0Z",
+   "M50 0V312H890V0ZM854 36V276H86V36ZM50 764V800H688V764H398L688 364H644L369 742L94 364H50L340 764ZM854 364V564H742V600H854V800H890V364Z"
+  ]
+ },
+ {
+  "key": "sprout",
+  "title": "발아",
+  "eng": "BOTANICAL STUDIES",
+  "colors": [
+   "#E2EBCD",
+   "#1D442E",
+   "#E9683C",
+   "#7EAD50",
+   "#FFFCE7"
+  ],
+  "names": [
+   "새싹",
+   "화분",
+   "물뿌리개",
+   "벌",
+   "햇빛",
+   "잎맥"
+  ],
+  "copy": "식물 브랜드와 워크숍에 어울립니다. 씨앗에서 줄기가 오르고 글자가 흙의 경계 위로 자랍니다.",
+  "objects": [
+   "<path d=\"M48 64Q-1 69 9 19Q56 19 48 64Z\" fill=\"#7EAD50\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M52 51Q50 3 92 8Q92 55 52 51Z\" fill=\"#1D442E\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M50 84V52L80 21M50 64L20 31\" fill=\"none\" stroke=\"#FFFCE7\" stroke-width=\"3\"/><path d=\"M12 90Q49 51 88 90Z\" fill=\"#E9683C\" stroke=\"none\" stroke-width=\"0\"/>",
+   "<path d=\"M25 55H75L67 93H33Z\" fill=\"#E9683C\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"21\" y=\"51\" width=\"58\" height=\"10\" rx=\"0\" fill=\"#1D442E\"/><path d=\"M50 51V24\" fill=\"none\" stroke=\"#1D442E\" stroke-width=\"4\"/><g transform=\"translate(20 -2) scale(.6)\"><g transform=\"rotate(0.0 50 50)\"><circle cx=\"50\" cy=\"26\" r=\"17\" fill=\"#FFFCE7\"/></g><g transform=\"rotate(60.0 50 50)\"><circle cx=\"50\" cy=\"26\" r=\"17\" fill=\"#FFFCE7\"/></g><g transform=\"rotate(120.0 50 50)\"><circle cx=\"50\" cy=\"26\" r=\"17\" fill=\"#FFFCE7\"/></g><g transform=\"rotate(180.0 50 50)\"><circle cx=\"50\" cy=\"26\" r=\"17\" fill=\"#FFFCE7\"/></g><g transform=\"rotate(240.0 50 50)\"><circle cx=\"50\" cy=\"26\" r=\"17\" fill=\"#FFFCE7\"/></g><g transform=\"rotate(300.0 50 50)\"><circle cx=\"50\" cy=\"26\" r=\"17\" fill=\"#FFFCE7\"/></g><circle cx=\"50\" cy=\"50\" r=\"14\" fill=\"#E9683C\"/></g>",
+   "<circle cx=\"76\" cy=\"53\" r=\"18\" fill=\"none\" stroke=\"#1D442E\" stroke-width=\"6\"/><path d=\"M30 37H74V82H30L6 34L15 29L30 53Z\" fill=\"#7EAD50\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"24\" y=\"34\" width=\"55\" height=\"8\" rx=\"0\" fill=\"#1D442E\"/><g transform=\"rotate(-28 12 27)\"><rect x=\"4\" y=\"24\" width=\"19\" height=\"7\" rx=\"0\" fill=\"#1D442E\"/></g><g transform=\"translate(52 63) scale(14)\"><path d=\"M0 -1Q.09 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1Z\" fill=\"#FFFCE7\" stroke=\"none\" stroke-width=\"0\"/></g>",
+   "<g transform=\"rotate(-20 50 50)\"><circle cx=\"42\" cy=\"31\" r=\"16\" fill=\"#FFFCE7\"/><circle cx=\"63\" cy=\"31\" r=\"16\" fill=\"#FFFCE7\"/><rect x=\"12\" y=\"39\" width=\"78\" height=\"39\" rx=\"20\" fill=\"#1D442E\"/><rect x=\"31\" y=\"39\" width=\"10\" height=\"39\" rx=\"0\" fill=\"#E9683C\"/><rect x=\"54\" y=\"39\" width=\"10\" height=\"39\" rx=\"0\" fill=\"#E9683C\"/><circle cx=\"79\" cy=\"53\" r=\"3\" fill=\"#FFFCE7\"/></g>",
+   "<g transform=\"rotate(0.0 50 50)\"><rect x=\"48\" y=\"3\" width=\"4\" height=\"15\" rx=\"0\" fill=\"#E9683C\"/></g><g transform=\"rotate(30.0 50 50)\"><rect x=\"48\" y=\"3\" width=\"4\" height=\"15\" rx=\"0\" fill=\"#E9683C\"/></g><g transform=\"rotate(60.0 50 50)\"><rect x=\"48\" y=\"3\" width=\"4\" height=\"15\" rx=\"0\" fill=\"#E9683C\"/></g><g transform=\"rotate(90.0 50 50)\"><rect x=\"48\" y=\"3\" width=\"4\" height=\"15\" rx=\"0\" fill=\"#E9683C\"/></g><g transform=\"rotate(120.0 50 50)\"><rect x=\"48\" y=\"3\" width=\"4\" height=\"15\" rx=\"0\" fill=\"#E9683C\"/></g><g transform=\"rotate(150.0 50 50)\"><rect x=\"48\" y=\"3\" width=\"4\" height=\"15\" rx=\"0\" fill=\"#E9683C\"/></g><g transform=\"rotate(180.0 50 50)\"><rect x=\"48\" y=\"3\" width=\"4\" height=\"15\" rx=\"0\" fill=\"#E9683C\"/></g><g transform=\"rotate(210.0 50 50)\"><rect x=\"48\" y=\"3\" width=\"4\" height=\"15\" rx=\"0\" fill=\"#E9683C\"/></g><g transform=\"rotate(240.0 50 50)\"><rect x=\"48\" y=\"3\" width=\"4\" height=\"15\" rx=\"0\" fill=\"#E9683C\"/></g><g transform=\"rotate(270.0 50 50)\"><rect x=\"48\" y=\"3\" width=\"4\" height=\"15\" rx=\"0\" fill=\"#E9683C\"/></g><g transform=\"rotate(300.0 50 50)\"><rect x=\"48\" y=\"3\" width=\"4\" height=\"15\" rx=\"0\" fill=\"#E9683C\"/></g><g transform=\"rotate(330.0 50 50)\"><rect x=\"48\" y=\"3\" width=\"4\" height=\"15\" rx=\"0\" fill=\"#E9683C\"/></g><circle cx=\"50\" cy=\"50\" r=\"25\" fill=\"#E9683C\"/><circle cx=\"43\" cy=\"48\" r=\"2\" fill=\"#1D442E\"/><circle cx=\"57\" cy=\"48\" r=\"2\" fill=\"#1D442E\"/><path d=\"M43 56Q50 63 57 56\" fill=\"none\" stroke=\"#1D442E\" stroke-width=\"2\"/>",
+   "<path d=\"M50 4Q-14 46 50 96Q114 46 50 4Z\" fill=\"#1D442E\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M50 97V17M50 47L32 32M50 65L25 44M50 51L69 32M50 73L76 49\" fill=\"none\" stroke=\"#E2EBCD\" stroke-width=\"3\"/>"
+  ],
+  "weight": 300,
+  "face": "바른체",
+  "style": "Light",
+  "letters": [
+   "M50 390V800H118V629H616V800H684V390ZM50 282V350H806V141H118V68H806V0H50V209H738V282ZM118 458H616V561H118ZM738 390V800H806V629H890V561H806V390Z",
+   "M367 0Q301 0 243.5 24.5Q186 49 142.5 92.5Q99 136 74.5 193.5Q50 251 50 317V483Q50 549 74.5 606.5Q99 664 142.5 707.5Q186 751 243.5 775.5Q301 800 367 800Q433 800 490.5 775.5Q548 751 591.5 707.5Q635 664 659.5 606.5Q684 549 684 483V317Q684 251 659.5 193.5Q635 136 591.5 92.5Q548 49 490.5 24.5Q433 0 367 0ZM367 68Q419 68 464.0 87.5Q509 107 543.0 141.0Q577 175 596.5 220.0Q616 265 616 317V483Q616 535 596.5 580.0Q577 625 543.0 659.0Q509 693 464.0 712.5Q419 732 367 732Q315 732 270.0 712.5Q225 693 191.0 659.0Q157 625 137.5 580.0Q118 535 118 483V317Q118 265 137.5 220.0Q157 175 191.0 141.0Q225 107 270.0 87.5Q315 68 367 68ZM738 0V800H806V434H890V366H806V0Z"
+  ]
+ },
+ {
+  "key": "express",
+  "title": "출발",
+  "eng": "PLATFORM 07",
+  "colors": [
+   "#FFCD30",
+   "#152028",
+   "#007F64",
+   "#FFFEF4",
+   "#F94B32"
+  ],
+  "names": [
+   "열차",
+   "승차권",
+   "여행가방",
+   "시계",
+   "방향표지",
+   "위치핀"
+  ],
+  "copy": "여행 안내와 행사 동선에 맞췄습니다. 역 안내판의 두 칸이 차례로 뒤집히며 진행 방향을 가리킵니다.",
+  "objects": [
+   "<rect x=\"17\" y=\"6\" width=\"66\" height=\"74\" rx=\"15\" fill=\"#152028\"/><rect x=\"24\" y=\"22\" width=\"52\" height=\"31\" rx=\"5\" fill=\"#FFFEF4\"/><rect x=\"40\" y=\"12\" width=\"20\" height=\"5\" rx=\"0\" fill=\"#007F64\"/><circle cx=\"31\" cy=\"65\" r=\"6\" fill=\"#FFCD30\"/><circle cx=\"69\" cy=\"65\" r=\"6\" fill=\"#FFCD30\"/><path d=\"M33 75L19 94M67 75L81 94M26 88H74\" fill=\"none\" stroke=\"#152028\" stroke-width=\"6\"/>",
+   "<g transform=\"rotate(-17 50 50)\"><path d=\"M6 24H94V41A9 9 0 0 0 94 59V76H6V59A9 9 0 0 0 6 41Z\" fill=\"#FFFEF4\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"64\" y=\"26\" width=\"3\" height=\"6\" rx=\"0\" fill=\"#152028\"/><rect x=\"64\" y=\"36\" width=\"3\" height=\"6\" rx=\"0\" fill=\"#152028\"/><rect x=\"64\" y=\"46\" width=\"3\" height=\"6\" rx=\"0\" fill=\"#152028\"/><rect x=\"64\" y=\"56\" width=\"3\" height=\"6\" rx=\"0\" fill=\"#152028\"/><rect x=\"64\" y=\"66\" width=\"3\" height=\"6\" rx=\"0\" fill=\"#152028\"/><path d=\"M17 46H37V36L54 50L37 64V54H17Z\" fill=\"#007F64\" stroke=\"none\" stroke-width=\"0\"/></g>",
+   "<path d=\"M39 27V12H61V27\" fill=\"none\" stroke=\"#152028\" stroke-width=\"6\"/><rect x=\"11\" y=\"25\" width=\"78\" height=\"58\" rx=\"8\" fill=\"#007F64\"/><rect x=\"26\" y=\"25\" width=\"6\" height=\"58\" rx=\"0\" fill=\"#152028\"/><rect x=\"68\" y=\"25\" width=\"6\" height=\"58\" rx=\"0\" fill=\"#152028\"/><circle cx=\"50\" cy=\"54\" r=\"12\" fill=\"#FFFEF4\"/><g transform=\"translate(50 54) scale(9)\"><path d=\"M0 -1Q.09 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1Z\" fill=\"#F94B32\" stroke=\"none\" stroke-width=\"0\"/></g><circle cx=\"27\" cy=\"87\" r=\"5\" fill=\"#152028\"/><circle cx=\"73\" cy=\"87\" r=\"5\" fill=\"#152028\"/>",
+   "<circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"#152028\"/><circle cx=\"50\" cy=\"50\" r=\"37\" fill=\"#FFFEF4\"/><g transform=\"rotate(0.0 50 50)\"><rect x=\"49\" y=\"17\" width=\"2\" height=\"6\" rx=\"0\" fill=\"#152028\"/></g><g transform=\"rotate(30.0 50 50)\"><rect x=\"49\" y=\"17\" width=\"2\" height=\"6\" rx=\"0\" fill=\"#152028\"/></g><g transform=\"rotate(60.0 50 50)\"><rect x=\"49\" y=\"17\" width=\"2\" height=\"6\" rx=\"0\" fill=\"#152028\"/></g><g transform=\"rotate(90.0 50 50)\"><rect x=\"49\" y=\"17\" width=\"2\" height=\"6\" rx=\"0\" fill=\"#152028\"/></g><g transform=\"rotate(120.0 50 50)\"><rect x=\"49\" y=\"17\" width=\"2\" height=\"6\" rx=\"0\" fill=\"#152028\"/></g><g transform=\"rotate(150.0 50 50)\"><rect x=\"49\" y=\"17\" width=\"2\" height=\"6\" rx=\"0\" fill=\"#152028\"/></g><g transform=\"rotate(180.0 50 50)\"><rect x=\"49\" y=\"17\" width=\"2\" height=\"6\" rx=\"0\" fill=\"#152028\"/></g><g transform=\"rotate(210.0 50 50)\"><rect x=\"49\" y=\"17\" width=\"2\" height=\"6\" rx=\"0\" fill=\"#152028\"/></g><g transform=\"rotate(240.0 50 50)\"><rect x=\"49\" y=\"17\" width=\"2\" height=\"6\" rx=\"0\" fill=\"#152028\"/></g><g transform=\"rotate(270.0 50 50)\"><rect x=\"49\" y=\"17\" width=\"2\" height=\"6\" rx=\"0\" fill=\"#152028\"/></g><g transform=\"rotate(300.0 50 50)\"><rect x=\"49\" y=\"17\" width=\"2\" height=\"6\" rx=\"0\" fill=\"#152028\"/></g><g transform=\"rotate(330.0 50 50)\"><rect x=\"49\" y=\"17\" width=\"2\" height=\"6\" rx=\"0\" fill=\"#152028\"/></g><path d=\"M50 26V50L70 64\" fill=\"none\" stroke=\"#007F64\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"50\" r=\"4\" fill=\"#F94B32\"/>",
+   "<rect x=\"6\" y=\"7\" width=\"88\" height=\"86\" rx=\"14\" fill=\"#007F64\"/><path d=\"M22 76V37H57V21L82 44L57 67V51H36V76Z\" fill=\"#FFFEF4\" stroke=\"none\" stroke-width=\"0\"/>",
+   "<path d=\"M50 96Q15 58 15 40A35 35 0 0 1 85 40Q85 58 50 96Z\" fill=\"#F94B32\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"50\" cy=\"40\" r=\"14\" fill=\"#FFFEF4\"/>"
+  ],
+  "weight": 400,
+  "face": "바른체",
+  "style": "Regular",
+  "letters": [
+   "M50 218V300H890V109H132V82H890V0H50V191H808V218ZM50 718V800H426V854H514V800H890V718H568L890 486H750L470 688L190 486H50L372 718ZM50 376V458H890V376H514V328H426V376Z",
+   "M50 262V350H806V131H138V88H806V0H50V219H718V262ZM50 390V800H150V645H552V800H652V390ZM706 390V800H806V645H890V545H806V390ZM150 490H552V545H150Z"
+  ]
+ },
+ {
+  "key": "oven",
+  "title": "반죽",
+  "eng": "MORNING BAKERY",
+  "colors": [
+   "#FFDBBC",
+   "#592C26",
+   "#DC4423",
+   "#FFF7DA",
+   "#D89D46"
+  ],
+  "names": [
+   "식빵",
+   "크루아상",
+   "거품기",
+   "밀대",
+   "오븐장갑",
+   "체리"
+  ],
+  "copy": "베이커리 메뉴와 신제품 티저에 쓰세요. 반죽처럼 눌린 글자가 부풀어 오르고 빵 위로 김이 납니다.",
+  "objects": [
+   "<path d=\"M18 50C-7 34 13 7 34 12Q50 3 66 12C91 7 107 34 82 50V90H18Z\" fill=\"#D89D46\" stroke=\"#592C26\" stroke-width=\"4\"/><path d=\"M26 45Q1 17 44 20Q54 14 70 22Q92 36 74 45V81H26Z\" fill=\"#FFF7DA\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"34\" y=\"40\" width=\"31\" height=\"25\" rx=\"6\" fill=\"#FFDBBC\"/><rect x=\"40\" y=\"35\" width=\"29\" height=\"23\" rx=\"5\" fill=\"#D89D46\"/>",
+   "<path d=\"M16 86Q-7 24 50 15Q108 24 84 86L64 65Q50 57 36 65Z\" fill=\"#D89D46\" stroke=\"#592C26\" stroke-width=\"4\"/><path d=\"M34 12Q50 6 66 12L60 59H40Z\" fill=\"#DC4423\" stroke=\"#592C26\" stroke-width=\"3\"/><path d=\"M9 38L34 65M91 38L66 65\" fill=\"none\" stroke=\"#592C26\" stroke-width=\"4\"/>",
+   "<g transform=\"rotate(35 50 50)\"><rect x=\"44\" y=\"55\" width=\"12\" height=\"41\" rx=\"6\" fill=\"#DC4423\"/><path d=\"M50 59C-6 -7 106 -7 50 59ZM50 59C27 -7 73 -7 50 59Z\" fill=\"none\" stroke=\"#592C26\" stroke-width=\"4\"/></g>",
+   "<g transform=\"rotate(-33 50 50)\"><rect x=\"5\" y=\"43\" width=\"90\" height=\"14\" rx=\"6\" fill=\"#592C26\"/><rect x=\"20\" y=\"32\" width=\"60\" height=\"36\" rx=\"5\" fill=\"#D89D46\"/><path d=\"M30 32V68M70 32V68\" fill=\"none\" stroke=\"#FFF7DA\" stroke-width=\"4\"/></g>",
+   "<g transform=\"rotate(-18 50 50)\"><path d=\"M24 89V30C24 -2 71 -2 71 30V47Q84 27 95 45L71 78V89Z\" fill=\"#DC4423\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"21\" y=\"75\" width=\"53\" height=\"15\" rx=\"0\" fill=\"#592C26\"/><g transform=\"translate(47 40) scale(19)\"><path d=\"M0 -1Q.09 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1Z\" fill=\"#FFF7DA\" stroke=\"none\" stroke-width=\"0\"/></g></g>",
+   "<path d=\"M29 66Q36 27 57 10L73 64\" fill=\"none\" stroke=\"#592C26\" stroke-width=\"5\"/><path d=\"M56 12Q17 -3 16 22Q41 37 56 12Z\" fill=\"#592C26\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"29\" cy=\"70\" r=\"20\" fill=\"#DC4423\"/><circle cx=\"70\" cy=\"68\" r=\"20\" fill=\"#DC4423\"/><circle cx=\"23\" cy=\"63\" r=\"5\" fill=\"#FFF7DA\"/><circle cx=\"64\" cy=\"61\" r=\"5\" fill=\"#FFF7DA\"/>"
+  ],
+  "weight": 500,
+  "face": "바른체",
+  "style": "Medium",
+  "letters": [
+   "M54 322V800H168V616H522V800H635V322ZM54 0V258H168V110H803V0ZM689 322V800H803V616H886V506H803V322ZM168 432H522V506H168Z",
+   "M54 706V800H886V706H585L886 486H720L470 669L220 486H54L355 706ZM54 173V276H886V0H778V173ZM54 368V462H886V368H524V308H416V368Z"
+  ]
+ },
+ {
+  "key": "post",
+  "title": "도착",
+  "eng": "AIR MAIL",
+  "colors": [
+   "#E9422F",
+   "#FFF4DC",
+   "#201C24",
+   "#FBC847",
+   "#193FB2"
+  ],
+  "names": [
+   "봉투",
+   "우표",
+   "우체통",
+   "소인",
+   "편지",
+   "펜촉"
+  ],
+  "copy": "배송 안내와 초대장에 적합합니다. 봉투에서 편지가 펼쳐지고 제목 위에 소인이 한 번 찍힙니다.",
+  "objects": [
+   "<rect x=\"4\" y=\"19\" width=\"92\" height=\"62\" rx=\"3\" fill=\"#FFF4DC\"/><path d=\"M5 80L50 42L95 80\" fill=\"none\" stroke=\"#193FB2\" stroke-width=\"3\"/><path d=\"M5 21L50 60L95 21\" fill=\"#FFF4DC\" stroke=\"#193FB2\" stroke-width=\"4\"/><circle cx=\"50\" cy=\"56\" r=\"11\" fill=\"#E9422F\"/><g transform=\"translate(50 56) scale(8)\"><path d=\"M0 -1Q.09 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1Z\" fill=\"#FFF4DC\" stroke=\"none\" stroke-width=\"0\"/></g>",
+   "<rect x=\"13\" y=\"6\" width=\"74\" height=\"88\" rx=\"0\" fill=\"#FFF4DC\"/><circle cx=\"13\" cy=\"13\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"87\" cy=\"13\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"13\" cy=\"25\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"87\" cy=\"25\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"13\" cy=\"37\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"87\" cy=\"37\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"13\" cy=\"49\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"87\" cy=\"49\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"13\" cy=\"61\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"87\" cy=\"61\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"13\" cy=\"73\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"87\" cy=\"73\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"13\" cy=\"85\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"87\" cy=\"85\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"20\" cy=\"6\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"20\" cy=\"94\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"32\" cy=\"6\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"32\" cy=\"94\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"44\" cy=\"6\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"44\" cy=\"94\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"56\" cy=\"6\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"56\" cy=\"94\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"68\" cy=\"6\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"68\" cy=\"94\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"80\" cy=\"6\" r=\"3\" fill=\"#E9422F\"/><circle cx=\"80\" cy=\"94\" r=\"3\" fill=\"#E9422F\"/><rect x=\"23\" y=\"16\" width=\"54\" height=\"68\" rx=\"0\" fill=\"#193FB2\"/><circle cx=\"56\" cy=\"37\" r=\"14\" fill=\"#FBC847\"/><path d=\"M23 84V73L40 44L52 66L64 52L77 73V84Z\" fill=\"#201C24\" stroke=\"none\" stroke-width=\"0\"/>",
+   "<rect x=\"43\" y=\"62\" width=\"14\" height=\"34\" rx=\"0\" fill=\"#201C24\"/><path d=\"M9 66V37Q9 13 32 13H71Q92 13 92 37V66Z\" fill=\"#FFF4DC\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M10 66V38Q10 13 31 13Q52 13 52 38V66Z\" fill=\"#201C24\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"16\" y=\"32\" width=\"30\" height=\"6\" rx=\"0\" fill=\"#FFF4DC\"/><path d=\"M67 50V5H90V18H73V50Z\" fill=\"#193FB2\" stroke=\"none\" stroke-width=\"0\"/>",
+   "<circle cx=\"42\" cy=\"50\" r=\"34\" fill=\"none\" stroke=\"#FFF4DC\" stroke-width=\"4\"/><circle cx=\"42\" cy=\"50\" r=\"26\" fill=\"none\" stroke=\"#FFF4DC\" stroke-width=\"2\"/><g transform=\"translate(40 50) scale(19)\"><path d=\"M0 -1Q.09 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1Z\" fill=\"#FBC847\" stroke=\"none\" stroke-width=\"0\"/></g><path d=\"M52 40q11 -7 22 0t22 0\" fill=\"none\" stroke=\"#201C24\" stroke-width=\"4\"/><path d=\"M52 50q11 -7 22 0t22 0\" fill=\"none\" stroke=\"#201C24\" stroke-width=\"4\"/><path d=\"M52 60q11 -7 22 0t22 0\" fill=\"none\" stroke=\"#201C24\" stroke-width=\"4\"/>",
+   "<g transform=\"rotate(-12 50 50)\"><rect x=\"17\" y=\"10\" width=\"66\" height=\"80\" rx=\"0\" fill=\"#FFF4DC\"/><rect x=\"25\" y=\"20\" width=\"17\" height=\"14\" rx=\"0\" fill=\"#193FB2\"/><rect x=\"26\" y=\"43\" width=\"47\" height=\"4\" rx=\"0\" fill=\"#201C24\"/><rect x=\"26\" y=\"53\" width=\"47\" height=\"4\" rx=\"0\" fill=\"#201C24\"/><rect x=\"26\" y=\"63\" width=\"47\" height=\"4\" rx=\"0\" fill=\"#201C24\"/><rect x=\"26\" y=\"73\" width=\"25\" height=\"4\" rx=\"0\" fill=\"#201C24\"/></g>",
+   "<g transform=\"rotate(30 50 50)\"><path d=\"M50 6L83 52L66 77H34L17 52Z\" fill=\"#FBC847\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M50 8V47\" fill=\"none\" stroke=\"#201C24\" stroke-width=\"4\"/><circle cx=\"50\" cy=\"47\" r=\"7\" fill=\"#201C24\"/><rect x=\"29\" y=\"78\" width=\"42\" height=\"13\" rx=\"0\" fill=\"#201C24\"/></g>"
+  ],
+  "weight": 600,
+  "face": "바른체",
+  "style": "SemiBold",
+  "letters": [
+   "M115 278V800H825V680H242V398H825V278H534V120H882V0H58V120H406V278Z",
+   "M58 680V800H275V854H402V800H619V680H425L619 322H479L339 581L198 322H58L252 680ZM58 138V258H800V0H672V138ZM672 322V800H800V621H882V501H800V322Z"
+  ]
+ }
+]

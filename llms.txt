@@ -2,6 +2,27 @@
 
 > Korean display typeface for titles. Slanted IntoRest and upright IntoRestUpright, weights 200–600. MIT. npm install intorest-font
 
+## 인토레스트 무료 한글 디자인 자료
+
+- [폰트](https://intorest.tech/font.html) · 기본체와 바른체, 200부터 600까지 다섯 굵기, TTF 10종. 제목을 직접 조판할 때 사용합니다.
+- [디자인 키트](https://intorest.tech/design-kit.html) · 한 테마의 SVG 6개와 4초 모션을 포스터와 영상에 함께 사용할 수 있습니다. 10테마, SVG 일러스트 60개, 1280×720 무음 MP4 10편, 편집용 HTML. 글자는 윤곽선입니다.
+- [AI 에이전트 스킬](https://intorest.tech/ai-skill.html) · Codex와 Claude Code에서 한글 제목 배치, 매체별 구성, 검수 절차를 반복 적용합니다. 가이드 14종과 스크립트 2개를 제공하며 폰트 파일과 영상 생성 서비스는 별도입니다.
+- [디자인 키트 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-Design-Kit-v4.zip)
+- [스킬 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-Font-Skill-v4.zip)
+
+## 테마별 다운로드
+
+- [월식 · 기본체 200](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-eclipse-v4.zip) · 토성, 천체망원경, 우주선, 초승달, 별자리, 전파위성
+- [항해 · 기본체 300](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-voyage-v4.zip) · 돛단배, 등대, 닻, 구명환, 종이배, 파도
+- [소풍 · 기본체 400](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-picnic-v4.zip) · 피크닉바구니, 자전거, 꽃, 샌드위치, 과일, 플라스크
+- [재생 · 기본체 500](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-groove-v4.zip) · 바이닐, 턴테이블, 카세트, 헤드폰, 음표, 마이크
+- [점화 · 기본체 600](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-ignite-v4.zip) · 불꽃, 레이싱헬멧, 체커기, 스피드미터, 번개, 스파크
+- [초점 · 바른체 200](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-focus-v4.zip) · 카메라, 조리개, 필름, 롤필름, 프레임, 렌즈
+- [발아 · 바른체 300](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-sprout-v4.zip) · 새싹, 화분, 물뿌리개, 벌, 햇빛, 잎맥
+- [출발 · 바른체 400](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-express-v4.zip) · 열차, 승차권, 여행가방, 시계, 방향표지, 위치핀
+- [반죽 · 바른체 500](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-oven-v4.zip) · 식빵, 크루아상, 거품기, 밀대, 오븐장갑, 체리
+- [도착 · 바른체 600](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-post-v4.zip) · 봉투, 우표, 우체통, 소인, 편지, 펜촉
+
 ## Usage
 - [Installation and CSS](https://github.com/bakjonghyo52/intorest-font#readme)
 - [Optional agent skill](https://raw.githubusercontent.com/bakjonghyo52/intorest-font/main/skills/intorest-font/SKILL.md)
