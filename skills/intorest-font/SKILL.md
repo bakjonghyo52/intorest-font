@@ -1,9 +1,22 @@
 ---
 name: intorest-font
-description: 인토레스트(IntoRest) 폰트로 한글 포스터, 유튜브 썸네일, 카드뉴스, 릴스 커버, 발표 표지, 로고와 모션을 만들거나 웹폰트와 별표 효과를 적용할 때 사용한다. Use when IntoRest typography or its star effects are requested.
+description: 인토레스트(IntoRest) 폰트로 한글 포스터, 유튜브 썸네일, 카드뉴스, 릴스 커버, 발표 표지, 로고, 웹사이트, SVG 오브젝트, 키네틱 모션과 상업 영상 모델용 프롬프트을 만들거나 웹폰트와 별표 효과를 적용할 때 사용한다. Use when IntoRest typography or its star effects are requested.
 ---
 
 # 인토레스트로 제목 만들기
+
+## 작업 선택
+
+영상 모델에 넣을 프롬프트만 요청하면 [상업 영상 마스터](references/commercial-prompt.md)를 읽고 그 출력 계약을 우선한다. 이 경우 제작 보고와 파일 전달 절차를 생략한다.
+
+실제 디자인 요청은 [레이아웃과 본문](references/layout.md) 및 해당 매체 가이드를 읽는다. 재사용할 오브젝트나 타이포그래피가 필요하면 [서체별 조형](references/objects.md)을 함께 적용한다.
+
+- [유튜브 썸네일](references/thumbnail.md)
+- [모션그래픽](references/motion.md)
+- [행사 포스터](references/poster.md)
+- [카드뉴스](references/carousel.md)
+- [홈페이지](references/web.md)
+- [키네틱 타이포그래피](references/kinetic.md)
 
 ## 내용부터 결정한다
 

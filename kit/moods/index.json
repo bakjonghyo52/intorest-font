@@ -1,0 +1,142 @@
+[
+  {
+    "key": "orbit",
+    "title": "궤도",
+    "weight": 200,
+    "face": "기본체",
+    "style": "ExtraLight",
+    "mood": "우주 · 테크",
+    "reason": "얇은 사선과 타원이 같은 방향으로 흐릅니다. 전시 타이틀이나 기술 영상 도입부에 어울립니다.",
+    "colors": [
+      "#13206A",
+      "#F4F4FF",
+      "#80F0F9"
+    ]
+  },
+  {
+    "key": "wind",
+    "title": "바람",
+    "weight": 300,
+    "face": "기본체",
+    "style": "Light",
+    "mood": "자연 · 여행",
+    "reason": "열린 곡선 사이로 여백을 남깁니다. 가벼운 제목과 여행 릴스에 사용하세요.",
+    "colors": [
+      "#D5F3E6",
+      "#073F3D",
+      "#03756D"
+    ]
+  },
+  {
+    "key": "pulse",
+    "title": "리듬",
+    "weight": 400,
+    "face": "기본체",
+    "style": "Regular",
+    "mood": "음악 · 공연",
+    "reason": "높이가 다른 막대가 음절마다 박자를 만듭니다. 공연 포스터와 오프닝에 맞습니다.",
+    "colors": [
+      "#FFAD98",
+      "#24143B",
+      "#6724B7"
+    ]
+  },
+  {
+    "key": "dash",
+    "title": "질주",
+    "weight": 500,
+    "face": "기본체",
+    "style": "Medium",
+    "mood": "스포츠 · 출시",
+    "reason": "기울기와 화살표가 진행 방향을 강조합니다. 출시일이나 짧은 행동 문구를 붙여 보세요.",
+    "colors": [
+      "#D7FF43",
+      "#111126",
+      "#1F41E0"
+    ]
+  },
+  {
+    "key": "flash",
+    "title": "번쩍",
+    "weight": 600,
+    "face": "기본체",
+    "style": "SemiBold",
+    "mood": "세일 · 축제",
+    "reason": "두꺼운 획과 날카로운 방사형을 대비시킵니다. 작은 썸네일에서 한 단어를 강조하세요.",
+    "colors": [
+      "#1F41E0",
+      "#FFFDF4",
+      "#D7FF43"
+    ]
+  },
+  {
+    "key": "ripple",
+    "title": "잔물결",
+    "weight": 200,
+    "face": "바른체",
+    "style": "ExtraLight",
+    "mood": "명상 · 공간",
+    "reason": "바른체의 고른 기준선과 동심원을 맞춥니다. 공간 소개나 조용한 장면에 어울립니다.",
+    "colors": [
+      "#F7F3E8",
+      "#293856",
+      "#315AB2"
+    ]
+  },
+  {
+    "key": "bloom",
+    "title": "정원",
+    "weight": 300,
+    "face": "바른체",
+    "style": "Light",
+    "mood": "문화 · 라이프",
+    "reason": "꽃잎의 얇은 윤곽이 글자 안쪽 여백을 살립니다. 전시 초대장에 추천합니다.",
+    "colors": [
+      "#FFD8E7",
+      "#431737",
+      "#A32B5F"
+    ]
+  },
+  {
+    "key": "balance",
+    "title": "균형",
+    "weight": 400,
+    "face": "바른체",
+    "style": "Regular",
+    "mood": "건축 · 편집",
+    "reason": "아치와 격자에 제목의 수직축을 맞춥니다. 목차와 정보 카드의 구획에 쓰세요.",
+    "colors": [
+      "#FFE17B",
+      "#18212E",
+      "#5939AE"
+    ]
+  },
+  {
+    "key": "module",
+    "title": "조립",
+    "weight": 500,
+    "face": "바른체",
+    "style": "Medium",
+    "mood": "제품 · 데이터",
+    "reason": "둥근 모듈을 차례로 놓아 정보 단위를 구분합니다. 서비스 기능과 데이터 설명에 적합합니다.",
+    "colors": [
+      "#1B2432",
+      "#EAF4FD",
+      "#75F4CA"
+    ]
+  },
+  {
+    "key": "mass",
+    "title": "묵직",
+    "weight": 600,
+    "face": "바른체",
+    "style": "SemiBold",
+    "mood": "브랜드 · 선언",
+    "reason": "두꺼운 면과 빈 틈을 교차시켜 로고나 캠페인 슬로건의 무게를 받칩니다.",
+    "colors": [
+      "#FF633C",
+      "#151420",
+      "#FFF6DC"
+    ]
+  }
+]

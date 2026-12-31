@@ -6,7 +6,26 @@
 
 ## AI와 함께 디자인하기
 
-[디자인 키트 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-Design-Kit-v2.zip) · [에이전트 스킬 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-Font-Skill-v2.zip) · [AI용 문서 목록](https://github.com/bakjonghyo52/intorest-font/blob/main/llms.txt)
+[디자인 키트 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-Design-Kit-v3.zip) · [에이전트 스킬 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-Font-Skill-v3.zip) · [AI용 문서 목록](https://github.com/bakjonghyo52/intorest-font/blob/main/llms.txt)
+
+### 서체별 오브젝트와 모션
+
+[10가지 조합 미리보기](https://intorest.tech/design-kit.html) · [실무 가이드](https://intorest.tech/ai-skill.html) · [10초 영상 프롬프트 예시](https://github.com/bakjonghyo52/intorest-font/blob/main/skills/intorest-font/references/brand-example.txt)
+
+각 키트에는 투명 배경 SVG 3개, 실제 글자를 윤곽선으로 바꾼 견본, 3초 무음 MP4와 움직임을 편집하는 HTML이 들어 있습니다.
+
+| 서체 | 추천 조합 | 받기 |
+|---|---|---|
+| 기본체 200 | 궤도 · 우주 · 테크 | [개별 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-orbit-v3.zip) |
+| 기본체 300 | 바람 · 자연 · 여행 | [개별 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-wind-v3.zip) |
+| 기본체 400 | 리듬 · 음악 · 공연 | [개별 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-pulse-v3.zip) |
+| 기본체 500 | 질주 · 스포츠 · 출시 | [개별 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-dash-v3.zip) |
+| 기본체 600 | 번쩍 · 세일 · 축제 | [개별 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-flash-v3.zip) |
+| 바른체 200 | 잔물결 · 명상 · 공간 | [개별 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-ripple-v3.zip) |
+| 바른체 300 | 정원 · 문화 · 라이프 | [개별 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-bloom-v3.zip) |
+| 바른체 400 | 균형 · 건축 · 편집 | [개별 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-balance-v3.zip) |
+| 바른체 500 | 조립 · 제품 · 데이터 | [개별 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-module-v3.zip) |
+| 바른체 600 | 묵직 · 브랜드 · 선언 | [개별 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-mass-v3.zip) |
 
 **바로 만들기**　키트의 [kit/start.html](https://github.com/bakjonghyo52/intorest-font/blob/main/kit/start.html)을 브라우저에서 열어 두 줄 제목과 배색을 바꾸고 썸네일이나 포스터를 PNG로 저장하세요. CSS 색상 변수와 Figma용 팔레트는 kit 폴더에 있습니다. 인쇄용 A3는 examples/poster.html을 사용하세요.
 
