@@ -1,0 +1,23 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>인토레스트 디자인 키트</title>
+<link rel="stylesheet" href="../fonts/woff2/intorest.css"><link rel="stylesheet" href="editor.css">
+<style>body{max-width:1200px;margin:4vw auto;padding:0 4vw;font:17px/1.6 system-ui;color:#111126}h1,h2{font-family:IntoRest;color:#1f41e0}a{color:inherit}</style>
+<h1>인토레스트 디자인 키트</h1>
+<p>제목과 날짜를 교체하세요. 포스터 PNG는 화면용입니다. A3 인쇄는 <a href="../examples/poster.html">포스터 HTML</a>을 편집해 PDF로 출력하세요.</p>
+<div class="ir-editor">
+  <canvas role="img"></canvas>
+  <div class="fields">
+    <label>용도<select name="format"><option value="thumbnail">유튜브 썸네일</option><option value="poster">세로 포스터</option></select></label>
+    <label>색상 조합<select name="palette"><option value="0">블루 · 라임</option><option value="1">잉크 · 코랄</option><option value="2">크림 · 블루</option></select></label>
+    <label class="wide">제목 첫 줄<input name="first" value="오늘 밤" maxlength="40"></label>
+    <label class="wide">제목 둘째 줄<input name="second" value="별자리 찾기" maxlength="40"></label>
+    <label class="wide">날짜와 장소 또는 채널 이름<input name="info" value="NIGHT SKY CLUB" maxlength="65"></label>
+    <label class="wide">장식<select name="star"><option value="*">별 *</option><option value="*+*">쌍별 *+*</option><option value="*!">팡 *!</option><option value="★">큰 별 ★</option><option value="">없음</option></select></label>
+    <output class="wide" aria-live="polite"></output>
+    <button class="wide" type="button" data-save disabled>PNG 저장 ↓</button>
+  </div>
+</div>
+<h2>작업별 원본</h2>
+<p><a href="../examples/youtube-thumbnail.html">썸네일</a> · <a href="../examples/instagram-carousel.html">카드뉴스 1</a> · <a href="../examples/carousel-02.html">2</a> · <a href="../examples/carousel-03.html">3</a> · <a href="../examples/reels-cover.html">릴스 커버</a> · <a href="../examples/presentation.html">발표 표지</a> · <a href="../examples/logo.html">로고</a> · <a href="../examples/motion.html">모션</a></p>
+<p>문구는 HTML의 text 요소에서 수정하세요. Figma에서는 figma 폴더의 윤곽선 SVG를 불러오세요. 배색은 <a href="palette.svg">팔레트 SVG</a>에서 추출하거나 <a href="tokens.css">CSS 변수</a>를 사용하세요.</p>
+<script src="editor.js"></script></html>

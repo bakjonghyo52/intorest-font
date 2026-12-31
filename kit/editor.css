@@ -1,0 +1,10 @@
+.ir-editor {display:grid;grid-template-columns:1.5fr 1fr;background:#f3f3f6;gap:clamp(16px,3vw,46px);padding:clamp(14px,2.6vw,40px);align-items:center;margin:26px 0 48px}
+.ir-editor canvas {width:100%;height:auto;max-height:560px;object-fit:contain}
+.ir-editor .fields {display:grid;grid-template-columns:1fr 1fr;gap:12px;min-width:0}
+.ir-editor .wide {grid-column:1/-1}
+.ir-editor label {font:700 14px/1.55 system-ui,sans-serif;min-width:0}
+.ir-editor :is(input,select) {display:block;width:100%;padding:9px;border:1px solid #cacbd4;border-radius:6px;background:white;color:#111126;font:500 16px/1.4 system-ui;box-sizing:border-box;min-height:44px}
+.ir-editor output {font:500 14px/1.45 system-ui}
+.ir-editor [data-save],#typebook #design-kit .ir-editor [data-save] {font:700 16px system-ui;background:#1f41e0;color:white;padding:12px 16px;border:0;border-radius:10px;cursor:pointer}
+.ir-editor [data-save]:disabled {opacity:.5}
+@media(max-width:800px){.ir-editor{grid-template-columns:1fr}.ir-editor canvas{max-height:350px}}

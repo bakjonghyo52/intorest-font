@@ -11,3 +11,5 @@
 - [HTML templates](https://github.com/bakjonghyo52/intorest-font/tree/main/examples)
 - [Figma-ready SVGs](https://github.com/bakjonghyo52/intorest-font/tree/main/figma)
 - [License](https://raw.githubusercontent.com/bakjonghyo52/intorest-font/main/LICENSE)
+- [Channel decisions](https://raw.githubusercontent.com/bakjonghyo52/intorest-font/main/skills/intorest-font/references/art-direction.md)
+- [Preflight checklist](https://raw.githubusercontent.com/bakjonghyo52/intorest-font/main/skills/intorest-font/references/preflight.md)

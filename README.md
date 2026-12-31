@@ -6,7 +6,11 @@
 
 ## AI와 함께 디자인하기
 
-[디자인 키트 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-Design-Kit.zip) · [에이전트 스킬 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-Font-Skill.zip) · [AI용 문서 목록](https://github.com/bakjonghyo52/intorest-font/blob/main/llms.txt)
+[디자인 키트 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-Design-Kit-v2.zip) · [에이전트 스킬 ZIP](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-Font-Skill-v2.zip) · [AI용 문서 목록](https://github.com/bakjonghyo52/intorest-font/blob/main/llms.txt)
+
+**바로 만들기**　키트의 [kit/start.html](https://github.com/bakjonghyo52/intorest-font/blob/main/kit/start.html)을 브라우저에서 열어 두 줄 제목과 배색을 바꾸고 썸네일이나 포스터를 PNG로 저장하세요. CSS 색상 변수와 Figma용 팔레트는 kit 폴더에 있습니다. 인쇄용 A3는 examples/poster.html을 사용하세요.
+
+**스킬이 하는 일**　같은 제목이라도 썸네일은 160×90에서 핵심어가 읽히는지, 행사 포스터는 날짜와 장소가 정확한지 따로 확인하도록 안내합니다. [매체별 설계](https://github.com/bakjonghyo52/intorest-font/blob/main/skills/intorest-font/references/art-direction.md)와 [출력 점검표](https://github.com/bakjonghyo52/intorest-font/blob/main/skills/intorest-font/references/preflight.md), HTML 예제용 글자 경계 검사 스크립트를 제공합니다.
 
 ![별자리 관측회 포스터, AI 소식 카드뉴스, 클릭을 부르는 썸네일](https://raw.githubusercontent.com/bakjonghyo52/intorest-font/main/assets/previews/gallery.png)
 
