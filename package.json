@@ -1,7 +1,7 @@
 {
   "name": "intorest-font",
   "version": "7.100.1",
-  "description": "IntoRest Korean display webfont in two styles and five weights for posters, presentations and logos",
+  "description": "인토레스트 (IntoRest) · PPT 표지·행사 포스터·로고용 무료 한글 제목 폰트. 기본체와 바른체 각 5굵기. Korean display font for slides, posters and logos. Slanted and upright, five weights each. WOFF2 + CSS · MIT.",
   "author": "IntoRest <bak@intorest.tech>",
   "contributors": [
     "bbang-heeyeon",
@@ -22,14 +22,23 @@
     "webfont",
     "typography",
     "인토레스트",
-    "한글폰트"
+    "한글폰트",
+    "korean-font",
+    "display-font",
+    "hangul-font",
+    "제목폰트",
+    "상업용무료폰트",
+    "poster-design",
+    "presentation",
+    "logo-design",
+    "포스터",
+    "발표자료",
+    "로고"
   ],
   "files": [
     "fonts/woff2",
     "AUTHORS.txt",
-    "llms.txt",
-    "skills/intorest-font",
-    "examples"
+    "llms.txt"
   ],
   "main": "fonts/woff2/intorest.css",
   "style": "fonts/woff2/intorest.css",
@@ -38,5 +47,8 @@
   ],
   "publishConfig": {
     "access": "public"
+  },
+  "bugs": {
+    "url": "https://github.com/bakjonghyo52/intorest-font/issues"
   }
 }
