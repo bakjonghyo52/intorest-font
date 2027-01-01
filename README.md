@@ -6,6 +6,8 @@ Korean display font for slides, posters and logos. Slanted and upright, five wei
 
 [직접 입력해 보기](https://intorest.tech/font.html) · [Windows·macOS용 TTF 받기](https://github.com/bakjonghyo52/intorest-font/releases/download/v7.100/IntoRest-v7.100-TTF.zip) · [npm 패키지](https://www.npmjs.com/package/intorest-font) · [MIT 원문](https://github.com/bakjonghyo52/intorest-font/blob/main/LICENSE)
 
+**협업 문의**　[bak@intorest.tech](mailto:bak@intorest.tech)
+
 **상업 작업에도 무료인가요?** 개인과 기업 모두 광고, 영상, 인쇄물에 무료로 사용할 수 있습니다. 파일이나 주요 부분을 재배포할 때는 저작권 표시와 MIT 허가문을 포함하세요.
 
 **무엇을 설치하나요?** PowerPoint·Figma 등에서 글꼴을 고르려면 TTF를 설치하세요. 웹 프로젝트에는 WOFF2와 CSS가 들어 있는 npm 패키지를 사용하세요. npm 설치로 컴퓨터의 글꼴 목록이 바뀌지는 않습니다.

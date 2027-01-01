@@ -10,3 +10,5 @@
 - [Design kit](https://github.com/bakjonghyo52/intorest-design-kit)
 - [Agent skill](https://raw.githubusercontent.com/bakjonghyo52/intorest-skill/main/SKILL.md)
 - [Preview](https://intorest.tech/font.html)
+
+협업 문의 (Collaboration inquiries) · bak@intorest.tech
